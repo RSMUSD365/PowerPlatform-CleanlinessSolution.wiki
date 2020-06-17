@@ -48,11 +48,11 @@ _Users can navigate to Microsoft Power BI through the website above. Also, they 
   * The management dashboard provides a report on what areas are in need of attention as live updates are pulled into her management application
 
 ### Use Case
-_#### Set up App/Homepage (Manager or Employee)_
+#### _Set up App/Homepage (Manager or Employee)_
 1.	Open the App
 2.	In the homepage, select a department where the kiosk where reside in the store for feedback collection
 3.	Once the department is selected, click the button to start collecting customer feedback
-#### Feedback Input (Customer)
+#### _Feedback Input (Customer)_
 1.	Customer approaches kiosk
 2.	Customer reads the prompt to understand where they are providing feedback
 3.	Customer notes the Next Cleaned and Last Cleaned times
@@ -63,15 +63,15 @@ _#### Set up App/Homepage (Manager or Employee)_
   * Note: the conformation screen takes 10 seconds to return to the feedback input screen. This prevents customers from spamming inaccurate feedback 
   * Note: the bad feedback screen displays a different conformation scree
 5.	The customer moves on to continue shopping
-#### Exit (Manager or Employee)
+#### _Exit (Manager or Employee)_
 1.	Exit the Survey Collection screen
-o	Select the green bar of the banner
-•	An invisible button is hidden there which will navigate the application back to the homepage
-•	The purpose of this is to hide the ability to navigate away from the screen from customers
+  * Select the green bar of the banner
+    * An invisible button is hidden there which will navigate the application back to the homepage
+    * The purpose of this is to hide the ability to navigate away from the screen from customers
 2.	Exit the application
-o	In the homepage, click the white ‘X’ in the top right corner of the app, this will close the app
+  * In the homepage, click the white ‘X’ in the top right corner of the app, this will close the app
 
-	Note: The executor of this scenario should understand cases and be able to explain what functionality user can setup and implement with cases
+  * Note: The executor of this scenario should understand cases and be able to explain what functionality user can setup and implement with cases
 
 
 ## Employee App
