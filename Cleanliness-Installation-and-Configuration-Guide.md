@@ -30,6 +30,8 @@ Note: the unmanaged package allows customization's, the managed package does not
 * Click 'Next'
 * Click 'Import'
 
+![Choose File](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/ChooseFile.png)
+
 * Click 'Close'
 * The import will complete with two warnings. These will be addressed in the next section
 
