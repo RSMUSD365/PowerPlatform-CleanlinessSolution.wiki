@@ -128,7 +128,7 @@ All data will reside within the Cleanliness Management Application.
   * Click Import From Excel
   * Choose the file below 
 
-[Sample Areas](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/Sample%20Areas.xlsx)
+[Sample Areas](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/Sample%20Areas.xlsx?raw=true)
 
 * To setup you own master data, click + New to create a new Area
 * Enter the General Information about the Area
