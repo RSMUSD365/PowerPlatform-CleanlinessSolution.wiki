@@ -4,9 +4,10 @@
 3. Verify connections step.
 ![Verify the Power Automate connections for App Notifications and CDS](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/pa-push-notifications-connections-verified.jpg?raw=true)
 
-## Required Licenses
+## Required Technologies
 * Microsoft Power Apps
 * Microsoft Power BI
+    * License: Power BI Pro
 
 ## Installation and Configuration Instructions
 1. Download the latest Cleanliness release package from GitHub
