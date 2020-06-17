@@ -17,6 +17,7 @@
 ![Click Solutions](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CleanlinessSolution/master/docs/images/Install_1.png)
 
 
+
     3. Click Import in the top pane  
     4. Click Choose File
     5. Click Downloaded Solution File
