@@ -27,19 +27,84 @@
     4. Click Employee App
     5. On the detail screen copy the App ID, you will need it in the next section
 
-Define Security Roles and Share with Users
+## Define Security Roles and Share with Users
 1.	Add users to the Security Roles: Retail Managers or Retail Employees
     1.	Within the Cleanliness solution click the gear in the top right of Power Apps
     2.	Click Advanced Settings
     3.	Click the Settings drop down arrow and select Security
-    d.	Click Users
-    e.	Check the box for the user
-    f.	Click Manage Roles
-    g.	Select a Role Name and click Ok
+    4.	Click Users
+    5.	Check the box for the user
+    6.	Click Manage Roles
+    7.	Select a Role Name and click Ok
 2.	Share the Employee App and Feedback Kiosk App with your employee's user accounts
-    a.	Within the Cleanliness solution select the application you wish to share 
-    b.	Click Share in the top pane
-    c.	Enter in the user name or email address of the user account to share the app with
-    i.	Check if you would like the user to be a Co-owner of the app
-    d.	Click Share
+    1.	Within the Cleanliness solution select the application you wish to share 
+    2.	Click Share in the top pane
+    3.	Enter in the user name or email address of the user account to share the app with
+    4.	Check if you would like the user to be a Co-owner of the app
+    5.	Click Share
 
+## Configure the Flows
+### Ensure the 4 flows of the Cleanliness solution are connected to the correct components:
+* Send Push Notification for one-time Jobs
+* Schedule Daily Jobs
+* When a Job is Created, Create Tasks from the related Task Template
+* Job Estimated Completion Time Calculation
+
+1.	Configure a connection for Send Push Notification for one-time Jobs
+    1. Click the Cleanliness Solution    
+    2.	Click the “Send Push Notification for one-time Jobs” flow 
+    3.	Click the Edit button on the Power Automate screen    
+    4. Click the + button on the Power Apps Notification connection
+    5. For the Connection Name enter: Cleanliness Employee App
+    6. For the Target application, enter in the App ID we copied earlier and click Create
+    7. Configure the Common Data Service (current environment) by clicking the + symbol. The page will navigate away and refresh with both connectors showing as connected.
+    8. Click Continue to complete the setup of the connections and then Save to finish configuring the Flow
+    9. Close the window for the “Send Push Notification for one-time Jobs” to return to the Cleanliness solution screen
+2. Edit the “Schedule Daily Jobs” flow and verify the connections are setup for Common Data Service (Current Environment)    
+    1.	Click the Cleanliness Solution
+    2.	Click the “Schedule Daily Jobs” flow 
+    3.	Click Continue on the Connection screen; ensure the connection is within the current environment and the current environment is where the solution was imported to
+        1.	The red arrow points to the current environment
+        2.	If there is no connection, add a connection through the Edit button of the Connections screen (see above)
+    4.	Click Save on the Schedule Daily Jobs editor screen to finish configuring the flow
+    5.	Close the window for the “Schedule Daily Jobs” to return to the Cleanliness solution screen
+3.	Repeat the process of step 2 for the following flows
+    1.	When a Job is Created, Create Tasks from the related Task Template
+    2.	Job Estimated Job Completion Calculation
+
+## Load Sample Data or Setup Master Data
+### All data will reside within the Cleanliness Management Application.    
+1.	Within the Cleanliness Solution, click the Cleanliness Management Application
+    1.	Click Play in the top right of the App Designer
+2.	Configure the work Areas
+    1.	Navigate to the Area screen by diff from the Site Map on the left
+    2.	If you wish to use sample data import the excel file
+        1.	Click Import From Excel
+        2.	Choose the file below 
+    3.	To setup you own master data, click + New to create a new Area
+    4.	Enter the General Information about the Area
+    5.	Save and Close
+3.	Configure the Job Templates
+    1.	Click Job Templates from the site map on the left
+    2.	If you wish to use sample data import the excel file
+        1.	Click Import From Excel
+        2.	Choose the file below
+ 
+    3.	To setup you own master data, click + New to create a new Job Template
+    4.	Enter in General information of the job
+    5.	Enter in Frequency Scheduling information to define when during the week the job will be performed
+        1.	This set is critical, the “Schedule Daily Jobs” flow will use this information to determine when to create an instance of this Job Template and how many of them to create
+    6.	Save and Close 
+_Note: Identical Jobs in different areas of the store must be created as separate Job Templates. (EX: two job templates must be created for washing windows at the front entrance and washing windows at a common area)_    
+4.	Configure the Template Tasks to fit your needs
+    1.	Click Task Templates from the site map on the left
+    2.	If you wish to use sample data import the excel file
+        1.	Click Import From Excel
+        2.	Choose the file below 
+    3.	To setup you own master data, click + New to create a new Task Template
+    4.	Enter in the General Information
+        1.	Enter a Job Template ID, this links the Task Template  to a Job Template
+    5.	Enter in instructions associated with completing the task
+    6.	Insert an image, if desired
+    7.	Save and Close
+_Note: Identical tasks for different jobs must be created as separate Task Templates. (EX: two task templates must be created for scrubbing windows at the front entrance and at the common area)_
