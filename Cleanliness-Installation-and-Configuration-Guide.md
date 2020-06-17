@@ -15,6 +15,7 @@
 
 *Cleanliness_1_0_0_9_managed.zip
 *Cleanliness_1_0_0_10_unmanaged.zip
+
 2. Install the solution into your environment
     1. Navigate to [make.powerapps.com](make.powerapps.com) and login with your licensed Power Apps account 
     2. Click Solutions in the left pane
