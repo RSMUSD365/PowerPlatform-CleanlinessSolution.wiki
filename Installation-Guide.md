@@ -6,6 +6,7 @@
 
 ## Required Technologies
 * Microsoft Power Apps
+* Microsoft Power Automate
 * Microsoft Power BI
     * License: Power BI Pro
 
