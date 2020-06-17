@@ -11,7 +11,7 @@
     * License: Power BI Pro
 
 # Installation and Configuration Instructions
-### 1. Install the solution into your environment
+## Install the solution into your environment
 * Download the latest Cleanliness release package from GitHub
   * Cleanliness_1_0_0_9_managed.zip
   * Cleanliness_1_0_0_10_unmanaged.zip
@@ -39,20 +39,24 @@ Note: the unmanaged package allows customization's, the managed package does not
 * The import will complete with two warnings. These will be addressed in the next section
 
 ## Define Security Roles and Share with Users
-1.	Add users to the Security Roles: Retail Managers or Retail Employees
-    1.	Within the Cleanliness solution click the gear in the top right of Power Apps
-    2.	Click Advanced Settings
-    3.	Click the Settings drop down arrow and select Security
-    4.	Click Users
-    5.	Check the box for the user
-    6.	Click Manage Roles
-    7.	Select a Role Name and click Ok
-2.	Share the Employee App and Feedback Kiosk App with your employee's user accounts
-    1.	Within the Cleanliness solution select the application you wish to share 
-    2.	Click Share in the top pane
-    3.	Enter in the user name or email address of the user account to share the app with
-    4.	Check if you would like the user to be a Co-owner of the app
-    5.	Click Share
+
+# 1. Add users to the Security Roles: Retail Managers or Retail Employees
+
+* Within the Cleanliness solution click the gear in the top right of Power Apps
+* Click Advanced Settings
+* Click the Settings drop down arrow and select Security
+* Click Users
+* Check the box for the user
+* Click Manage Roles
+* Select a Role Name and click Ok
+
+# 2. Share the Employee App and Feedback Kiosk App with your employee's user accounts
+
+* Within the Cleanliness solution select the application you wish to share 
+* Click Share in the top pane
+* Enter in the user name or email address of the user account to share the app with
+* Check if you would like the user to be a Co-owner of the app
+* Click Share
 
 ## Configure the Flows
 Ensure the 4 flows of the Cleanliness solution are connected to the correct components:
@@ -61,7 +65,7 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 * When a Job is Created, Create Tasks from the related Task Template
 * Job Estimated Completion Time Calculation
 
-###Get the App ID for the Employee App
+### Get the App ID for the Employee App
   * Navigate to [make.powerapps.com](make.powerapps.com)
   * Click Solutions
   * Click the Cleanliness solution
