@@ -25,12 +25,15 @@ Note: the unmanaged package allows customization's, the managed package does not
 ![Click Solutions](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CleanlinessSolution/master/docs/images/Install_1.png)
 
 * Click 'Choose File'
+
+![Choose File](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/ChooseFile.png)
+
 * Click Downloaded Solution File
 * Click 'Next'
 * Click 'Next'
 * Click 'Import'
 
-![Choose File](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/ChooseFile.png)
+![Import](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Import.png)
 
 * Click 'Close'
 * The import will complete with two warnings. These will be addressed in the next section
