@@ -11,27 +11,28 @@
     * License: Power BI Pro
 
 # Installation and Configuration Instructions
-### 1. Download the latest Cleanliness release package from GitHub
-* Cleanliness_1_0_0_9_managed.zip
-* Cleanliness_1_0_0_10_unmanaged.zip
+### 1. Install the solution into your environment
+* Download the latest Cleanliness release package from GitHub
+  * Cleanliness_1_0_0_9_managed.zip
+  * Cleanliness_1_0_0_10_unmanaged.zip
 
 Note: the unmanaged package allows customization's, the managed package does not
 
-2. Install the solution into your environment
-    1. Navigate to [make.powerapps.com](make.powerapps.com) and login with your licensed Power Apps account 
-    2. Click Solutions in the left pane
+* Install the solution into your environment
+* Navigate to [make.powerapps.com](make.powerapps.com) and login with your licensed Power Apps account 
+* Click Solutions in the left pane, and then click "Import" in the top pane
 
 ![Click Solutions](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CleanlinessSolution/master/docs/images/Install_1.png)
 
+* Click 'Choose File'
+* Click Downloaded Solution File
+* Click 'Next'
+* Click 'Next'
+* Click 'Import'
 
+* Click 'Close'
+* The import will complete with two warnings. These will be addressed in the next section
 
-    3. Click Import in the top pane  
-    4. Click Choose File
-    5. Click Downloaded Solution File
-    6. Click Next
-    7. Click Next
-    8. Click Import
-    9. Click Close
 3. Get the App ID for the Employee App
     1. Navigate to [make.powerapps.com](make.powerapps.com)
     2. Click Solutions
