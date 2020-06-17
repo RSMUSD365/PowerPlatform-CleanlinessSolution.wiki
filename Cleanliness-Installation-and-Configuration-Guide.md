@@ -121,9 +121,15 @@ All data will reside within the Cleanliness Management Application.
 * Click Play in the top right of the App Designer
 ### 2.	Configure the work Areas
 * Navigate to the Area screen by diff from the Site Map on the left
+
+![Site Map](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/SiteMap.png)
+
 * If you wish to use sample data import the excel file
   * Click Import From Excel
   * Choose the file below 
+
+[Sample Areas](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/Sample%20Areas.xlsx)
+
 * To setup you own master data, click + New to create a new Area
 * Enter the General Information about the Area
 * Save and Close
