@@ -115,40 +115,40 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 * Job Estimated Job Completion Calculation
 
 ## Load Sample Data or Setup Master Data
-### All data will reside within the Cleanliness Management Application.
+All data will reside within the Cleanliness Management Application.
     
-1.	Within the Cleanliness Solution, click the Cleanliness Management Application
-    1.	Click Play in the top right of the App Designer
-2.	Configure the work Areas
-    1.	Navigate to the Area screen by diff from the Site Map on the left
-    2.	If you wish to use sample data import the excel file
-        1.	Click Import From Excel
-        2.	Choose the file below 
-    3.	To setup you own master data, click + New to create a new Area
-    4.	Enter the General Information about the Area
-    5.	Save and Close
-3.	Configure the Job Templates
-    1.	Click Job Templates from the site map on the left
-    2.	If you wish to use sample data import the excel file
-        1.	Click Import From Excel
-        2.	Choose the file below
-    3.	To setup you own master data, click + New to create a new Job Template
-    4.	Enter in General information of the job
-    5.	Enter in Frequency Scheduling information to define when during the week the job will be performed
-        1.	This set is critical, the “Schedule Daily Jobs” flow will use this information to determine when to create an instance of this Job Template and how many of them to create
-    6.	Save and Close 
+### 1.	Within the Cleanliness Solution, click the Cleanliness Management Application
+* Click Play in the top right of the App Designer
+### 2.	Configure the work Areas
+* Navigate to the Area screen by diff from the Site Map on the left
+* If you wish to use sample data import the excel file
+  * Click Import From Excel
+  * Choose the file below 
+* To setup you own master data, click + New to create a new Area
+* Enter the General Information about the Area
+* Save and Close
+### 3. Configure the Job Templates
+* Click Job Templates from the site map on the left
+* If you wish to use sample data import the excel file
+  * Click Import From Excel
+ * Choose the file below
+* To setup you own master data, click + New to create a new Job Template
+* Enter in General information of the job
+* Enter in Frequency Scheduling information to define when during the week the job will be performed
+  * This set is critical, the “Schedule Daily Jobs” flow will use this information to determine when to create an instance of this Job Template and how many of them to create
+* Save and Close 
 _Note: Identical Jobs in different areas of the store must be created as separate Job Templates. (EX: two job templates must be created for washing windows at the front entrance and washing windows at a common area)_    
-4.	Configure the Template Tasks to fit your needs
-    1.	Click Task Templates from the site map on the left
-    2.	If you wish to use sample data import the excel file
-        1.	Click Import From Excel
-        2.	Choose the file below 
-    3.	To setup you own master data, click + New to create a new Task Template
-    4.	Enter in the General Information
-        1.	Enter a Job Template ID, this links the Task Template  to a Job Template
-    5.	Enter in instructions associated with completing the task
-    6.	Insert an image, if desired
-    7.	Save and Close
+* 4.	Configure the Template Tasks to fit your needs
+*     1.	Click Task Templates from the site map on the left
+*     2.	If you wish to use sample data import the excel file
+*         1.	Click Import From Excel
+*         2.	Choose the file below 
+*     3.	To setup you own master data, click + New to create a new Task Template
+*     4.	Enter in the General Information
+*         1.	Enter a Job Template ID, this links the Task Template  to a Job Template
+*     5.	Enter in instructions associated with completing the task
+*     6.	Insert an image, if desired
+*     7.	Save and Close
 _Note: Identical tasks for different jobs must be created as separate Task Templates. (EX: two task templates must be created for scrubbing windows at the front entrance and at the common area)_
 
 ## Configure Flows and Business Processes    
