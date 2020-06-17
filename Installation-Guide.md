@@ -29,9 +29,9 @@
 
 Define Security Roles and Share with Users
 1.	Add users to the Security Roles: Retail Managers or Retail Employees
-    a.	Within the Cleanliness solution click the gear in the top right of Power Apps
-    b.	Click Advanced Settings
-    c.	Click the Settings drop down arrow and select Security
+    1.	Within the Cleanliness solution click the gear in the top right of Power Apps
+    2.	Click Advanced Settings
+    3.	Click the Settings drop down arrow and select Security
     d.	Click Users
     e.	Check the box for the user
     f.	Click Manage Roles
