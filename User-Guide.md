@@ -31,9 +31,48 @@ _Users can navigate to Microsoft Power BI through the website above. Also, they 
 
 ## Feedback Kiosk App
 ### Objective
-o	Allow a manager of a store to measure their customers satisfaction of their cleanliness without disruption their shopping experience
-o	Allow quick set up that any employee within the store can perform
-o	Gather real time feedback in order to create management insights on customer satisfaction
+  * Allow a manager of a store to measure their customers satisfaction of their cleanliness without disruption their shopping experience
+  * Allow quick set up that any employee within the store can perform
+  * Gather real time feedback in order to create management insights on customer satisfaction
+
+###Scenario
+  * A manager of a store wants to make sure that each department in their store is meeting consumer standards
+  * Kiosks are set up in select areas of the store where customers can quickly input their feedback on the cleanliness of the area as they pass through the store
+    * A timer displays a confirmation screen of their submission
+    * The confirmation screen displays for 10 seconds to prevent a customer from spamming feedback entry
+  * Customers are able to view the time the department was last cleaned & next cleaned
+    * This provides the customer with assurance that the store is making a conscious effort to keep customers safe
+  * The manager is then able to view submitted feedback and approve this data for their dashboard analytics
+    * The reason for the approval step is to prevent any false data from being shown in their dashboard, where they will use data to make decisions
+    * For example, say a child can view the Kiosk and enjoys playing with the interface. After their parents find them, they have submitted 20 records of feedback
+  * The management dashboard provides a report on what areas are in need of attention as live updates are pulled into her management application
+
+### Use Case
+_#### Set up App/Homepage (Manager or Employee)_
+1.	Open the App
+2.	In the homepage, select a department where the kiosk where reside in the store for feedback collection
+3.	Once the department is selected, click the button to start collecting customer feedback
+#### Feedback Input (Customer)
+1.	Customer approaches kiosk
+2.	Customer reads the prompt to understand where they are providing feedback
+3.	Customer notes the Next Cleaned and Last Cleaned times
+  * This allows the store to display the effort they are taking to keep their customers and employee safe
+  * If there is no scheduled cleaning for the area the Next Cleaned will display “To Be Scheduled”
+4.	Select one of three feedback options (Good, Ok, Bad)
+  * View the conformation message provided
+  * Note: the conformation screen takes 10 seconds to return to the feedback input screen. This prevents customers from spamming inaccurate feedback 
+  * Note: the bad feedback screen displays a different conformation scree
+5.	The customer moves on to continue shopping
+#### Exit (Manager or Employee)
+1.	Exit the Survey Collection screen
+o	Select the green bar of the banner
+•	An invisible button is hidden there which will navigate the application back to the homepage
+•	The purpose of this is to hide the ability to navigate away from the screen from customers
+2.	Exit the application
+o	In the homepage, click the white ‘X’ in the top right corner of the app, this will close the app
+
+	Note: The executor of this scenario should understand cases and be able to explain what functionality user can setup and implement with cases
+
 
 ## Employee App
 ### Objective
