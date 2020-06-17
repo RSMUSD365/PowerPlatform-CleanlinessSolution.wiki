@@ -40,7 +40,7 @@ Note: the unmanaged package allows customization's, the managed package does not
 
 ## Define Security Roles and Share with Users
 
-# 1. Add users to the Security Roles: Retail Managers or Retail Employees
+### 1. Add users to the Security Roles: Retail Managers or Retail Employees
 
 * Within the Cleanliness solution click the gear in the top right of Power Apps
 * Click Advanced Settings
@@ -50,7 +50,7 @@ Note: the unmanaged package allows customization's, the managed package does not
 * Click Manage Roles
 * Select a Role Name and click Ok
 
-# 2. Share the Employee App and Feedback Kiosk App with your employee's user accounts
+### 2. Share the Employee App and Feedback Kiosk App with your employee's user accounts
 
 * Within the Cleanliness solution select the application you wish to share 
 * Click Share in the top pane
