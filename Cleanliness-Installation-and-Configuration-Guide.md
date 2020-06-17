@@ -12,10 +12,9 @@
 
 # Installation and Configuration Instructions
 ### 1. Download the latest Cleanliness release package from GitHub
-Note: the unmanaged package allows customization's, the managed package does not
-
 * Cleanliness_1_0_0_9_managed.zip
 * Cleanliness_1_0_0_10_unmanaged.zip
+Note: the unmanaged package allows customization's, the managed package does not
 
 2. Install the solution into your environment
     1. Navigate to [make.powerapps.com](make.powerapps.com) and login with your licensed Power Apps account 
