@@ -30,7 +30,7 @@ _Users can navigate to Microsoft Power Automate by entering the Cleanliness solu
 _Users can navigate to Microsoft Power BI through the website above. Also, they can download the Power BI Desktop application. Within the desktop application they can connect to the Power Apps Common Data Service, create dashboard and reports and publish them to the Power BI website_
 
 ## Technology
-
+![Technology used in the solution.](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CleanlinessSolution/master/docs/images/Power%20Apps%20MSFT%20Cleanliness%20App%20User%20Guide%20Technology.png)
 
 ## Feedback Kiosk App
 ### Objective
