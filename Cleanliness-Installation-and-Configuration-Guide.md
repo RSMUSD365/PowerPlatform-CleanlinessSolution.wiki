@@ -43,6 +43,9 @@ Note: the unmanaged package allows customization's, the managed package does not
 ### 1. Add users to the Security Roles: Retail Managers or Retail Employees
 
 * Within the Cleanliness solution click the gear in the top right of Power Apps
+
+![Power Apps Gear - Settings](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/PowerAps%20Gear.png)
+
 * Click Advanced Settings
 * Click the Settings drop down arrow and select Security
 * Click Users
@@ -53,6 +56,9 @@ Note: the unmanaged package allows customization's, the managed package does not
 ### 2. Share the Employee App and Feedback Kiosk App with your employee's user accounts
 
 * Within the Cleanliness solution select the application you wish to share 
+
+![Share an App](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/ShareApp.png)
+
 * Click Share in the top pane
 * Enter in the user name or email address of the user account to share the app with
 * Check if you would like the user to be a Co-owner of the app
@@ -65,7 +71,7 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 * When a Job is Created, Create Tasks from the related Task Template
 * Job Estimated Completion Time Calculation
 
-### Get the App ID for the Employee App
+### 1. Get the App ID for the Employee App
   * Navigate to [make.powerapps.com](make.powerapps.com)
   * Click Solutions
   * Click the Cleanliness solution
@@ -74,27 +80,27 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 
 ![Copy App ID](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/CopyAppID.png)
 
-1.	Configure a connection for Send Push Notification for one-time Jobs
-    1. Click the Cleanliness Solution    
-    2.	Click the “Send Push Notification for one-time Jobs” flow 
-    3.	Click the Edit button on the Power Automate screen    
-    4. Click the + button on the Power Apps Notification connection
-    5. For the Connection Name enter: Cleanliness Employee App
-    6. For the Target application, enter in the App ID we copied earlier and click Create
-    7. Configure the Common Data Service (current environment) by clicking the + symbol. The page will navigate away and refresh with both connectors showing as connected.
-    8. Click Continue to complete the setup of the connections and then Save to finish configuring the Flow
-    9. Close the window for the “Send Push Notification for one-time Jobs” to return to the Cleanliness solution screen
-2. Edit the “Schedule Daily Jobs” flow and verify the connections are setup for Common Data Service (Current Environment)    
-    1.	Click the Cleanliness Solution
-    2.	Click the “Schedule Daily Jobs” flow 
-    3.	Click Continue on the Connection screen; ensure the connection is within the current environment and the current environment is where the solution was imported to
-        1.	The red arrow points to the current environment
-        2.	If there is no connection, add a connection through the Edit button of the Connections screen (see above)
-    4.	Click Save on the Schedule Daily Jobs editor screen to finish configuring the flow
-    5.	Close the window for the “Schedule Daily Jobs” to return to the Cleanliness solution screen
-3.	Repeat the process of step 2 for the following flows
-    1.	When a Job is Created, Create Tasks from the related Task Template
-    2.	Job Estimated Job Completion Calculation
+### 2. Configure a connection for Send Push Notification for one-time Jobs
+* Click the Cleanliness Solution    
+* Click the “Send Push Notification for one-time Jobs” flow 
+* Click the Edit button on the Power Automate screen    
+* Click the + button on the Power Apps Notification connection
+* For the Connection Name enter: Cleanliness Employee App
+* For the Target application, enter in the App ID we copied earlier and click Create
+* Configure the Common Data Service (current environment) by clicking the + symbol. The page will navigate away and refresh with both connectors showing as connected.
+* Click Continue to complete the setup of the connections and then Save to finish configuring the Flow
+* Close the window for the “Send Push Notification for one-time Jobs” to return to the Cleanliness solution screen
+### 3. Edit the “Schedule Daily Jobs” flow and verify the connections are setup for Common Data Service (Current Environment)    
+* Click the Cleanliness Solution
+* Click the “Schedule Daily Jobs” flow 
+* Click Continue on the Connection screen; ensure the connection is within the current environment and the current environment is where the solution was imported to
+  * The red arrow points to the current environment
+  * If there is no connection, add a connection through the Edit button of the Connections screen (see above)
+* Click Save on the Schedule Daily Jobs editor screen to finish configuring the flow
+* Close the window for the “Schedule Daily Jobs” to return to the Cleanliness solution screen
+### 4. Repeat the process of step 2 for the following flows
+* When a Job is Created, Create Tasks from the related Task Template
+* Job Estimated Job Completion Calculation
 
 ## Load Sample Data or Setup Master Data
 ### All data will reside within the Cleanliness Management Application.
