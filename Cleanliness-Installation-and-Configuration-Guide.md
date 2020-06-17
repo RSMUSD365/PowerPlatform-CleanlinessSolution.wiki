@@ -71,6 +71,9 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
   * Click the Cleanliness solution
   * Click Employee App
   * On the detail screen copy the App ID, you will need it in the next section
+
+![Copy App ID](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/CopyAppID.png)
+
 1.	Configure a connection for Send Push Notification for one-time Jobs
     1. Click the Cleanliness Solution    
     2.	Click the “Send Push Notification for one-time Jobs” flow 
