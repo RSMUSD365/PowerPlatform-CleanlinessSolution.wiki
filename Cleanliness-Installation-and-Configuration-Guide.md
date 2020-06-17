@@ -10,8 +10,9 @@
 * Microsoft Power BI
     * License: Power BI Pro
 
-## Installation and Configuration Instructions
-1. Download the latest Cleanliness release package from GitHub; we recommend the unmanaged package if you with to make customizations'.
+# Installation and Configuration Instructions
+### 1. Download the latest Cleanliness release package from GitHub
+Note: the unmanaged package allows customization's, the managed package does not
 
 * Cleanliness_1_0_0_9_managed.zip
 * Cleanliness_1_0_0_10_unmanaged.zip
