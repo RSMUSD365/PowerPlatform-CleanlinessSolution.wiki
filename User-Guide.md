@@ -9,7 +9,7 @@
 
 [Employee App](#employee-app)
 
-[Cleanliness Management](cleanliness-management)
+[Cleanliness Management](#cleanliness-management)
 
 ## Solution Objective
 Many employers and employees are eager to get back to work but serious health concerns still remain. Consumers want to know that stores they are entering are taking the necessary precautions to keep them safe. Employees also want to know that the stores they work in are safe and their employers are taking the necessary precautions.
