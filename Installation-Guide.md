@@ -11,8 +11,8 @@
 ## Installation and Configuration Instructions
 1. Download the latest Cleanliness release package from GitHub
 2. Install the solution into your environment
-  1. Navigate to [make.powerapps.com](make.powerapps.com) and login with your licensed Power Apps account 
-  2. Click Solutions in the left pane
+    1. Navigate to [make.powerapps.com](make.powerapps.com) and login with your licensed Power Apps account 
+    2. Click Solutions in the left pane
   3. Click Import in the top pane
   4. Click Choose File
   5. Click Downloaded Solution File
