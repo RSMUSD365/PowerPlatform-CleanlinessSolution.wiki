@@ -56,10 +56,10 @@ Note: the unmanaged package allows customization's, the managed package does not
 ### 2. Share the Employee App and Feedback Kiosk App with your employee's user accounts
 
 * Within the Cleanliness solution select the application you wish to share 
+* Click Share in the top pane
 
 ![Share an App](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/ShareApp.png)
 
-* Click Share in the top pane
 * Enter in the user name or email address of the user account to share the app with
 * Check if you would like the user to be a Co-owner of the app
 * Click Share
@@ -83,10 +83,19 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 ### 2. Configure a connection for Send Push Notification for one-time Jobs
 * Click the Cleanliness Solution    
 * Click the “Send Push Notification for one-time Jobs” flow 
-* Click the Edit button on the Power Automate screen    
+* Click the Edit button on the Power Automate screen  
+
+![Edit Flow 1](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/EditFlow_1.png)
+  
 * Click the + button on the Power Apps Notification connection
+
+![Add Flow Connection](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/AddFlowConnection.png)
+
 * For the Connection Name enter: Cleanliness Employee App
 * For the Target application, enter in the App ID we copied earlier and click Create
+
+![Name Flow Connection](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/NameFlowConnection.png)
+
 * Configure the Common Data Service (current environment) by clicking the + symbol. The page will navigate away and refresh with both connectors showing as connected.
 * Click Continue to complete the setup of the connections and then Save to finish configuring the Flow
 * Close the window for the “Send Push Notification for one-time Jobs” to return to the Cleanliness solution screen
@@ -95,10 +104,13 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 * Click the “Schedule Daily Jobs” flow 
 * Click Continue on the Connection screen; ensure the connection is within the current environment and the current environment is where the solution was imported to
   * The red arrow points to the current environment
+
+![Current Environment](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/CurrentEnvironment.png)
+
   * If there is no connection, add a connection through the Edit button of the Connections screen (see above)
 * Click Save on the Schedule Daily Jobs editor screen to finish configuring the flow
 * Close the window for the “Schedule Daily Jobs” to return to the Cleanliness solution screen
-### 4. Repeat the process of step 2 for the following flows
+### 4. Repeat the process of step 3 for the following flows
 * When a Job is Created, Create Tasks from the related Task Template
 * Job Estimated Job Completion Calculation
 
