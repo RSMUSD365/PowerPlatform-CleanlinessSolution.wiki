@@ -14,6 +14,7 @@
 ### 1. Download the latest Cleanliness release package from GitHub
 * Cleanliness_1_0_0_9_managed.zip
 * Cleanliness_1_0_0_10_unmanaged.zip
+
 Note: the unmanaged package allows customization's, the managed package does not
 
 2. Install the solution into your environment
