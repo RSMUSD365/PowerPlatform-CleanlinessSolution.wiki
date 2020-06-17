@@ -27,4 +27,19 @@
     4. Click Employee App
     5. On the detail screen copy the App ID, you will need it in the next section
 
+Define Security Roles and Share with Users
+1.	Add users to the Security Roles: Retail Managers or Retail Employees
+    a.	Within the Cleanliness solution click the gear in the top right of Power Apps
+    b.	Click Advanced Settings
+    c.	Click the Settings drop down arrow and select Security
+    d.	Click Users
+    e.	Check the box for the user
+    f.	Click Manage Roles
+    g.	Select a Role Name and click Ok
+2.	Share the Employee App and Feedback Kiosk App with your employee's user accounts
+    a.	Within the Cleanliness solution select the application you wish to share 
+    b.	Click Share in the top pane
+    c.	Enter in the user name or email address of the user account to share the app with
+    i.	Check if you would like the user to be a Co-owner of the app
+    d.	Click Share
 
