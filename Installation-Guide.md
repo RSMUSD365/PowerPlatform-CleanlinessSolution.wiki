@@ -73,7 +73,8 @@
     2.	Job Estimated Job Completion Calculation
 
 ## Load Sample Data or Setup Master Data
-### All data will reside within the Cleanliness Management Application.    
+### All data will reside within the Cleanliness Management Application.
+    
 1.	Within the Cleanliness Solution, click the Cleanliness Management Application
     1.	Click Play in the top right of the App Designer
 2.	Configure the work Areas
@@ -89,7 +90,6 @@
     2.	If you wish to use sample data import the excel file
         1.	Click Import From Excel
         2.	Choose the file below
- 
     3.	To setup you own master data, click + New to create a new Job Template
     4.	Enter in General information of the job
     5.	Enter in Frequency Scheduling information to define when during the week the job will be performed
@@ -108,3 +108,13 @@ _Note: Identical Jobs in different areas of the store must be created as separat
     6.	Insert an image, if desired
     7.	Save and Close
 _Note: Identical tasks for different jobs must be created as separate Task Templates. (EX: two task templates must be created for scrubbing windows at the front entrance and at the common area)_
+
+## Configure Flows and Business Processes    
+
+1.	Run the Flow: "Generate Daily Jobs” to test creating daily Jobs from the Job Templates and Task Templates
+    1.	Click the “Schedule Daily Jobs” flow
+    2.	To set the flow to run automatically, click “Edit” on the Power Automate screen
+    3.	Open the “Recurrence” action to define the Interval, Frequency and Time of this flows schedule
+    4.	To manually run the flow, click “Run” on the Power Automate screen
+    5.	Click “Run Flow” in the pane on the right
+    6.	Click “Done”
