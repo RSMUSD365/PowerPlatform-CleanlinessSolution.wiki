@@ -38,13 +38,6 @@ Note: the unmanaged package allows customization's, the managed package does not
 * Click 'Close'
 * The import will complete with two warnings. These will be addressed in the next section
 
-3. Get the App ID for the Employee App
-    1. Navigate to [make.powerapps.com](make.powerapps.com)
-    2. Click Solutions
-    3. Click the Cleanliness solution
-    4. Click Employee App
-    5. On the detail screen copy the App ID, you will need it in the next section
-
 ## Define Security Roles and Share with Users
 1.	Add users to the Security Roles: Retail Managers or Retail Employees
     1.	Within the Cleanliness solution click the gear in the top right of Power Apps
@@ -62,12 +55,18 @@ Note: the unmanaged package allows customization's, the managed package does not
     5.	Click Share
 
 ## Configure the Flows
-### Ensure the 4 flows of the Cleanliness solution are connected to the correct components:
+Ensure the 4 flows of the Cleanliness solution are connected to the correct components:
 * Send Push Notification for one-time Jobs
 * Schedule Daily Jobs
 * When a Job is Created, Create Tasks from the related Task Template
 * Job Estimated Completion Time Calculation
 
+###Get the App ID for the Employee App
+  * Navigate to [make.powerapps.com](make.powerapps.com)
+  * Click Solutions
+  * Click the Cleanliness solution
+  * Click Employee App
+  * On the detail screen copy the App ID, you will need it in the next section
 1.	Configure a connection for Send Push Notification for one-time Jobs
     1. Click the Cleanliness Solution    
     2.	Click the “Send Push Notification for one-time Jobs” flow 
