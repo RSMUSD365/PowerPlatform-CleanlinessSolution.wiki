@@ -211,12 +211,29 @@ _Note: Identical tasks for different jobs must be created as separate Task Templ
 
 ![Publish](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Publish.png)
 
+### 3. Add the report to a Model Driven Dashboard
 * Navigate to [Power BI Online Service](app.powerbi.com), select the workspace you just published to, and click 'Reports'
 
 * Click the Management Dashboard - Feedback report to open
 * Select **File > Embed** and copy the https:// link
+
+![Embed Power BI](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Embed%20Power%20BI.png)
+
 * Open [Power Apps](make.powerapps.com/) and enter your environment
 * Click the gear in the top right and then select 'Admin center'
 
+![Admin Center](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Admin%20Center.png)
 
-* Next select **Settings > Product > Features > Embedded content set Power BI visualization embedding **to** On**, then click** Save**
+* Next select **Settings > Product > Features > Embedded content set Power BI visualization embedding** to On, then click Save and return to the Cleanliness solution
+* Select the dashboard or add a new dashboard by selecting **New > Dashboard**
+* Click Iframe
+
+![Insert Iframe](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Iframe.png)
+
+* Name and Label the Iframe
+* Paste the https:// link that was copied from the embed link in [Power BI Online Service](app.powerbi.com)
+* Click Ok
+* Save and Close the Dashboard Editor
+* When you have returned to the Solution, click 'Publish all customization's' it the top banner
+
+The Power BI Dashboard will now be viewable in your model drive app
