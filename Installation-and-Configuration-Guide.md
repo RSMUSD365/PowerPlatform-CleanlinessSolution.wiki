@@ -231,7 +231,7 @@ _Note: Identical tasks for different jobs must be created as separate Task Templ
 ![Insert Iframe](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Iframe.png)
 
 * Name and Label the Iframe
-* Paste the https:// link that was copied from the embed link in [Power BI Online Service](app.powerbi.com)
+* Paste the https:// link that was copied from the embed link from app.powerbi.com
 * Click Ok
 * Save and Close the Dashboard Editor
 * When you have returned to the Solution, click 'Publish all customization's' it the top banner
