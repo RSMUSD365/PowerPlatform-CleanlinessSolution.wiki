@@ -179,7 +179,17 @@ _Note: Identical tasks for different jobs must be created as separate Task Templ
 * Click “Done”
 
 ## Install Power BI
-### 1. Install your data
+
+### 1. Grab your Power Apps Environment URL
+* Open [Power Apps](make.powerapps.com/) and log in
+* Click the gear in the top right
+* Click Admin Center
+* Select your enrivonment
+* Copy the Environment URL
+
+![Environment URL](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Environment%20URL.png)
+
+### 2. Install your data
 * Download the [CleanlinessSolutionPowerBI.pbix](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/CleanlinessSolutionPowerBI.pbix?raw=true) file from GitHub 
 * Double click the file to open in Power BI Desktop, and select 'Transform Data'
 
