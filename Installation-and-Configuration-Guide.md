@@ -212,14 +212,14 @@ _Note: Identical tasks for different jobs must be created as separate Task Templ
 ![Publish](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Publish.png)
 
 ### 3. Add the report to a Model Driven Dashboard
-* Navigate to [Power BI Online Service](app.powerbi.com), select the workspace you just published to, and click 'Reports'
+* Search for app.powerbi.com, select the workspace you just published to, and click 'Reports'
 
 * Click the Management Dashboard - Feedback report to open
 * Select **File > Embed** and copy the https:// link
 
 ![Embed Power BI](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Embed%20Power%20BI.png)
 
-* Open [Power Apps](make.powerapps.com/) and enter your environment
+* Search for make.powerapps.com and enter your environment
 * Click the gear in the top right and then select 'Admin center'
 
 ![Admin Center](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Admin%20Center.png)
