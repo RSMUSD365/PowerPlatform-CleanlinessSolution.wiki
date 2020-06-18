@@ -1,8 +1,4 @@
-#Overview
-1. Download the latest solution from the [repository](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution)
-2. Edit the flows - 
-3. Verify connections step.
-![Verify the Power Automate connections for App Notifications and CDS](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/pa-push-notifications-connections-verified.jpg?raw=true)
+# Cleanliness Installation and Configuration Guide
 
 ## Required Technologies
 * Microsoft Power Apps
@@ -10,8 +6,8 @@
 * Microsoft Power BI
     * License: Power BI Pro
 
-# Installation and Configuration Instructions
-## Install the solution into your environment
+## Power App Installation and Configuration Instructions
+### 1. Install the solution into your environment
 * Download the latest Cleanliness release package from GitHub
   * Cleanliness_1_0_0_9_managed.zip
   * Cleanliness_1_0_0_10_unmanaged.zip
