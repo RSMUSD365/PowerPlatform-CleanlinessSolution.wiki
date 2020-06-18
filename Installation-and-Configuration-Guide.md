@@ -183,9 +183,20 @@ _Note: Identical tasks for different jobs must be created as separate Task Templ
 * Download the [CleanlinessSolutionPowerBI.pbix](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/CleanlinessSolutionPowerBI.pbix?raw=true) file from GitHub 
 * Double click the file to open in Power BI Desktop, and select 'Transform Data'
 
-
+![Transform Data](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Transform%20Data.png)
 
 * Select the URL query, and paste your environment URL into the Current Value box
+
+![Select URL](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Paste%20URL.png)
+
 * Select the rsm_CustomerFeedback & rsm_Area queries and click 'Edit credentials'
+
+![Edit Credentials](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Edit%20Credentials.png)
+
 * Sign in with your admin credentials, then click 'Close and apply'
+
+![Close and Apply](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Close%20and%20Apply.png)
+
 *Click 'Publish' and select a workspace
+
+![Publish](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Publish.png)
