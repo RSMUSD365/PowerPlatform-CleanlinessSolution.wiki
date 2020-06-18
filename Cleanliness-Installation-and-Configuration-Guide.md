@@ -169,7 +169,7 @@ _Note: Identical tasks for different jobs must be created as separate Task Templ
 * Click the “Schedule Daily Jobs” flow
 * To set the flow to run automatically, click “Edit” on the Power Automate screen
 
-![Edit Flow](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/EditFlow_2.png)
+![Edit Flow](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Edit%20Flow%20Schedule%20Daily%20Jobs.png)
 
 * Open the “Recurrence” action to define the Interval, Frequency and Time of this flows schedule
 
