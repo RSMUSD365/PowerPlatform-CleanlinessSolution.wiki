@@ -177,3 +177,15 @@ _Note: Identical tasks for different jobs must be created as separate Task Templ
 
 * Click “Run Flow” in the pane on the right
 * Click “Done”
+
+## Install Power BI
+### 1. Install your data
+* Download the [CleanlinessSolutionPowerBI.pbix](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/CleanlinessSolutionPowerBI.pbix?raw=true) file from GitHub 
+* Double click the file to open in Power BI Desktop, and select 'Transform Data'
+
+
+
+* Select the URL query, and paste your environment URL into the Current Value box
+* Select the rsm_CustomerFeedback & rsm_Area queries and click 'Edit credentials'
+* Sign in with your admin credentials, then click 'Close and apply'
+*Click 'Publish' and select a workspace
