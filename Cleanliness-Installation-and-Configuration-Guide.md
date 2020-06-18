@@ -125,18 +125,20 @@ All data will reside within the Cleanliness Management Application.
 ![Site Map](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/SiteMap.png)
 
 * If you wish to use sample data import the excel file
-    * Click to download the file below
-[Sample Areas](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/Sample%20Areas.xlsx?raw=true)
-
+    * Click [Sample Areas](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/Sample%20Areas.xlsx?raw=true)
+ to download the file below
   * Within the Cleanliness Management app, Click Import From Excel
+  * Select the downloaded file for import
 * To setup you own master data, click + New to create a new Area
 * Enter the General Information about the Area
 * Save and Close
 ### 3. Configure the Job Templates
 * Click Job Templates from the site map on the left
 * If you wish to use sample data import the excel file
-  * Click Import From Excel
-  * Choose the file below
+  * Click [Sample Job Templates](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/Sample%20Job%20Templates.xlsx?raw=true)
+to download the file below
+  * Within the Cleanliness Management app, Click Import From Excel
+  * Select the downloaded file for import
 * To setup you own master data, click + New to create a new Job Template
 * Enter in General information of the job
 * Enter in Frequency Scheduling information to define when during the week the job will be performed
@@ -148,8 +150,10 @@ _Note: Identical Jobs in different areas of the store must be created as separat
 ### 4. Configure the Template Tasks to fit your needs
 * Click Task Templates from the site map on the left
 * If you wish to use sample data import the excel file
-  * Click Import From Excel
-  * Choose the file below 
+  * Click [Sample Task Templates](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/Sample%20Task%20Templates.xlsx?raw=true)
+to download the file below
+  * Within the Cleanliness Management app, Click Import From Excel
+  * Select the downloaded file for import
 * To setup you own master data, click + New to create a new Task Template
 * Enter in the General Information
   * Enter a Job Template ID, this links the Task Template  to a Job Template
