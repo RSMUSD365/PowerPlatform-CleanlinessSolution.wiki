@@ -207,6 +207,16 @@ _Note: Identical tasks for different jobs must be created as separate Task Templ
 
 ![Close and Apply](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Close%20and%20Apply.png)
 
-*Click 'Publish' and select a workspace
+* Click 'Publish' and select a workspace
 
 ![Publish](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Publish.png)
+
+* Navigate to [Power BI Online Service](app.powerbi.com), select the workspace you just published to, and click 'Reports'
+
+* Click the Management Dashboard - Feedback report to open
+* Select **File > Embed** and copy the https:// link
+* Open [Power Apps](make.powerapps.com/) and enter your environment
+* Click the gear in the top right and then select 'Admin center'
+
+
+* Next select **Settings > Product > Features > Embedded content set Power BI visualization embedding **to** On**, then click** Save**
