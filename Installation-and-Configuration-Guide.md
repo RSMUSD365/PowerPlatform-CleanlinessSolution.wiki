@@ -236,4 +236,4 @@ _Note: Identical tasks for different jobs must be created as separate Task Templ
 * Save and Close the Dashboard Editor
 * When you have returned to the Solution, click 'Publish all customization's' it the top banner
 
-The Power BI Dashboard will now be viewable in your model drive app
+The Power BI Dashboard will now be viewable in the model driven app: Cleanliness Management
