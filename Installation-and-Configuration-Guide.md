@@ -15,7 +15,7 @@
 Note: the unmanaged package allows customization's, the managed package does not
 
 * Install the solution into your environment
-* Navigate to [make.powerapps.com](make.powerapps.com) and login with your licensed Power Apps account 
+* Search for make.powerapps.com in a web browser and login with your licensed Power Apps account 
 * Click Solutions in the left pane, and then click "Import" in the top pane
 
 ![Click Solutions](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CleanlinessSolution/master/docs/images/Install_1.png)
@@ -68,7 +68,7 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 * Job Estimated Completion Time Calculation
 
 ### 1. Get the App ID for the Employee App
-  * Navigate to [make.powerapps.com](make.powerapps.com)
+  * Search for make.powerapps.com in a web browser
   * Click Solutions
   * Click the Cleanliness solution
   * Click Employee App
@@ -181,7 +181,7 @@ _Note: Identical tasks for different jobs must be created as separate Task Templ
 ## Install Power BI
 
 ### 1. Grab your Power Apps Environment URL
-* Open [Power Apps](make.powerapps.com/) and log in
+* Search for make.powerapps.com in a web browser and log in
 * Click the gear in the top right
 * Click Admin Center
 * Select your enrivonment
@@ -212,7 +212,7 @@ _Note: Identical tasks for different jobs must be created as separate Task Templ
 ![Publish](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Publish.png)
 
 ### 3. Add the report to a Model Driven Dashboard
-* Search for app.powerbi.com, select the workspace you just published to, and click 'Reports'
+* Search for app.powerbi.com in a web browser, select the workspace you just published to, and click 'Reports'
 
 * Click the Management Dashboard - Feedback report to open
 * Select **File > Embed** and copy the https:// link
