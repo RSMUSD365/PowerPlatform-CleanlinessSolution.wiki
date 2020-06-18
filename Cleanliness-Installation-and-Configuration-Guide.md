@@ -165,10 +165,19 @@ _Note: Identical tasks for different jobs must be created as separate Task Templ
 
 ## Configure Flows and Business Processes    
 
-1.	Run the Flow: "Generate Daily Jobs” to test creating daily Jobs from the Job Templates and Task Templates
-    1.	Click the “Schedule Daily Jobs” flow
-    2.	To set the flow to run automatically, click “Edit” on the Power Automate screen
-    3.	Open the “Recurrence” action to define the Interval, Frequency and Time of this flows schedule
-    4.	To manually run the flow, click “Run” on the Power Automate screen
-    5.	Click “Run Flow” in the pane on the right
-    6.	Click “Done”
+### 1. Run the Flow: "Generate Daily Jobs” to test creating daily Jobs from the Job Templates and Task Templates
+* Click the “Schedule Daily Jobs” flow
+* To set the flow to run automatically, click “Edit” on the Power Automate screen
+
+![Edit Flow](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/EditFlow_2.png)
+
+* Open the “Recurrence” action to define the Interval, Frequency and Time of this flows schedule
+
+![Recurrence](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Recurrance.png)
+
+* To manually run the flow, click “Run” on the Power Automate screen
+
+![Run Flow](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/RunFlow.png)
+
+* Click “Run Flow” in the pane on the right
+* Click “Done”
