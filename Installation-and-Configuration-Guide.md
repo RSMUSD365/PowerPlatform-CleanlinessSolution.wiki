@@ -123,7 +123,11 @@ All data will reside within the Cleanliness Management Application.
 To Load Sample Data into the system:
 
     * Click [Sample Areas](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/Sample%20Areas.xlsx?raw=true) to download the excel file. Save the file to your desired location.
+
   * Within the Cleanliness Management app, Click Import From Excel
+
+![Import From Excel](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Import%20From%20Excel.png)
+
   * Click 'Choose File'
   * Select the downloaded file for import
   * Click Next
