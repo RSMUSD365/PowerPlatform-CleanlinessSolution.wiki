@@ -15,7 +15,7 @@
   * [Ckeabkubess_1_0_0_10_unmanaged.zip](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/Cleanliness_1_0_0_10_unmanaged.zip?raw=true)
 
 
-Note: the unmanaged package allows customization's, the managed package does not
+Note: an unmanaged solution can be edited and exported, while a managed solution can not be edited or exported, only add onto with other solutions. If you would like to learn more about which solution is right for you read Microsoft's [Introduction to Solutions](https://docs.microsoft.com/en-us/powerapps/developer/common-data-service/introduction-solutions#managed-and-unmanaged-solutions) documentation.
 
 * Search for make.powerapps.com in a web browser and login with your licensed Power Apps account 
 * Click Solutions in the left pane, and then click "Import" in the top pane
