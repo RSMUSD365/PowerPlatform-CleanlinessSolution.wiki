@@ -118,8 +118,11 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 All data will reside within the Cleanliness Management Application.
     
 ### 1.	Open the Cleanliness Management application
-* Within the Cleanliness Solution, click the Cleanliness Management Application
-* Click Play in the top right of the App Designer
+* Within the Cleanliness Solution find the Cleanliness Management Application
+* Click the 3 ellipsis to the right of the apps 'Display Name' and select 'Play'
+
+![Open Cleanliness Management](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Open%20Cleanliness%20Management.png)
+
 ### 2.	Configure the work Areas
 * Navigate to the Area screen by selecting from the Site Map on the left
 
