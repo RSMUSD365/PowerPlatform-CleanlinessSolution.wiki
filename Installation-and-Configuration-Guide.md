@@ -17,7 +17,6 @@
 
 Note: the unmanaged package allows customization's, the managed package does not
 
-* Install the solution into your environment
 * Search for make.powerapps.com in a web browser and login with your licensed Power Apps account 
 * Click Solutions in the left pane, and then click "Import" in the top pane
 
