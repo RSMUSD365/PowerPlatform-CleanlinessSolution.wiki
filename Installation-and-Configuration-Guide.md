@@ -9,8 +9,11 @@
 ## Power App Installation and Configuration Instructions
 ### 1. Install the solution into your environment
 * Download the latest Cleanliness release package from GitHub
-  * Cleanliness_1_0_0_9_managed.zip
-  * Cleanliness_1_0_0_10_unmanaged.zip
+
+  * [Cleanliness_1_0_0_9_managed.zip](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/Cleanliness_1_0_0_9_managed.zip?raw=true)
+
+  * [Ckeabkubess_1_0_0_10_unmanaged.zip](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/Cleanliness_1_0_0_10_unmanaged.zip?raw=true)
+
 
 Note: the unmanaged package allows customization's, the managed package does not
 
