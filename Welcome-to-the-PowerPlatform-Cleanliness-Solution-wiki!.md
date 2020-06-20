@@ -1,4 +1,4 @@
-Select here to Learn more about the Cleanliness Solution:
+Select here to learn more about the Cleanliness Solution:
 
 [Overview](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution)
 
