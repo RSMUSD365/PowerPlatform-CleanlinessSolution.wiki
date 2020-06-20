@@ -36,7 +36,7 @@ Note: a warning will display to advise on the type of solution that was imported
 
 * Click 'Close'
 
-Within your Power Apps - Solutions you will see Cleanliness as a solution in your environment
+Cleanliness will be a solution within your environments Power Apps - Solutions
 
 ## Define Security Roles and Share with Users
 
