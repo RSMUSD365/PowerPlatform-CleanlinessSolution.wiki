@@ -35,6 +35,7 @@ Note: a warning will display to advise on the type of solution that was imported
 ![Import](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Import.png)
 
 * Click 'Close'
+
 Within your Power Apps - Solutions you will see Cleanliness as a solution in your environment
 
 ## Define Security Roles and Share with Users
