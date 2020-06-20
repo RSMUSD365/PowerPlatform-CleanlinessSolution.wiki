@@ -117,7 +117,8 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 ## Load Sample Data or Setup Master Data
 All data will reside within the Cleanliness Management Application.
     
-### 1.	Within the Cleanliness Solution, click the Cleanliness Management Application
+### 1.	Open the Cleanliness Management Application
+* Within the Cleanliness Solution, click the Cleanliness Management Application
 * Click Play in the top right of the App Designer
 ### 2.	Configure the work Areas
 * Navigate to the Area screen by selecting from the Site Map on the left
