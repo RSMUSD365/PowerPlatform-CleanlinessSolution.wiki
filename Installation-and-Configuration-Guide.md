@@ -182,7 +182,7 @@ The contents of the unzipped file will be used to upload Sample Data
 ### 1.	Open the Cleanliness Management application
 * Within the Cleanliness Solution find the Cleanliness Management model driven app
 If you installed a managed solution:
-* Click Cleanliness Management
+* Open 'Cleanliness Management' to launch the app designer
 * Click Play in the top right
 
 ![Play - App Designer](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Play%20Model%20from%20App%20Designer.png)
@@ -348,9 +348,11 @@ Before you can complete this section ensure [Microsoft Power BI Desktop](https:/
 
 ### 3. Add the report to a Model Driven Dashboard
 * Search for [Power BI](https://app.powerbi.com) in a web browser, select the workspace you just published to, and click 'Datasets'
-* Find CleanlinessSolutionPowerBI, click the ellipses, and under Scheduled refresh, set “Keep your data up to date” to On, set “Refresh frequency” to Daily, then select Apply
+* Find CleanlinessSolutionPowerBI
+* Click the ellipses and select 'Settings'
+* Under Scheduled refresh, set “Keep your data up to date” to On, set “Refresh frequency” to Daily, then select Apply
 
-[Insert Image]
+![Schedule Refresh](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Schedule%20Refresh.png)
 
 * Return to the workspace and click 'Reports'
 * Click the CleanlinessSolutionPowerBI report to open
@@ -358,21 +360,26 @@ Before you can complete this section ensure [Microsoft Power BI Desktop](https:/
 
 ![Embed Power BI](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Embed%20Power%20BI.png)
 
-* Search for make.powerapps.com and enter your environment
+* Login to [Power Apps](https://make.powerapps.com) and enter the environment where the Cleanliness solution resides
 * Click the gear in the top right and then select 'Admin center'
 
 ![Admin Center](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Admin%20Center.png)
 
 * Next select **Settings > Product > Features > Embedded content set Power BI visualization embedding** to On
-* Click Save and return to the Cleanliness solution
-* Select 'Cleanliness - Manager Dashboard'
-* Select the existing Iframe
+* Click Save 
+* Return to the Cleanliness solution
+* Click 'Cleanliness - Manager Dashboard'
+* Select the 'Iframe: Feedback Summary' component
+* Click 'Edit Component'
 
-[Insert Image]
+![Select Iframe](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Select%20IFrame.png)
 
-* Paste the https:// link that was copied from the embed link from app.powerbi.com
-* Click Ok
-* Save and Close the Dashboard Editor
+* Delete the contents of the ‘URL’ field and paste in the Embed URL link from the Power BI Report
+
+
+
+* Click 'Ok'
+* Click 'Save' and 'Close'
 * When you have returned to the Solution, click 'Publish all customization's' it the top banner
 
 The Power BI Dashboard will now be viewable in the model driven app: Cleanliness Management
