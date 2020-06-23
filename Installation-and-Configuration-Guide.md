@@ -76,6 +76,7 @@ The manager will have to share every app with every user. An app can be shared w
 ![Share an App](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/ShareApp.png)
 
 * Enter in the user name or email address of the user account to share the app with
+  * Multiple users can be entered here
 * Check if you would like the user to be a Co-owner of the app
 * Click Share
 
