@@ -43,7 +43,7 @@ Note: some warnings may display and will be resolved using this guide
 
 Cleanliness will now be a solution within your environments Power Apps > Solutions
 
-###To Navigate to the Cleanliness solution:
+### To Navigate to the Cleanliness solution:
 * Open 'Solutions' in the left pane of the Power Apps environment
 * Check 'Cleanliness'
 * Select 'Edit'
