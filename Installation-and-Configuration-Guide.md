@@ -32,13 +32,14 @@ Note: an unmanaged solution can be edited and exported, while a managed solution
 
 ![Choose File](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/ChooseFile.png)
 
-Note: some warnings may display and will be resolved using this guide.
+Note: some warnings may display and will be resolved using this guide
 * Click Downloaded Solution File
 * Click 'Next'
 * Click 'Next'
 * Click 'Import'
 * Click 'Close'
-[Close Import Solution](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Close%20Import%20Solution.png)
+
+![Close Import Solution](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Close%20Import%20Solution.png)
 
 Cleanliness will now be a solution within your environments Power Apps > Solutions
 
