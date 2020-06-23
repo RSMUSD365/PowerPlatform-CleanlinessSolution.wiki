@@ -161,14 +161,13 @@ To Load Sample Data into the system:
 
 ![Import From Excel](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Import%20From%20Excel.png)
 
-  * Click 'Choose File'
-  * Open the _PowerPlatform-CleanlinessSolution.zip_ unzipped folder from your desktop and select the _Sample Area.csv_
-  * Click Next
-  * If you desire, Choose to 'Allow Duplicates'
-  * Click 'Review Mapping'
-  * Map the column names to the correct Fields, the names must match exactly
-  * For the 'Source Fields' that say '(Do Not Modify)' Map them to 'Ignore'
-  * Click 'Finish Import'
+* Click 'Choose File'
+* Open the _PowerPlatform-CleanlinessSolution.zip_ unzipped folder from your desktop and select the _Sample Area.csv_
+* Click Next
+* If you desire, Choose to 'Allow Duplicates'
+* Click 'Review Mapping'
+* Map the 'Source Fields' to match the image below, the fields that say '(Do Not Modify)' Map them to 'Ignore'
+* Click 'Finish Import'
 
 To setup you own Master Data: 
 * Click + New to create a new Area
@@ -176,17 +175,19 @@ To setup you own Master Data:
 * Save and Close
 ### 3. Configure the Job Templates
 * Click Job Templates from the site map on the left
-* If you wish to use sample data import the excel file
-  * Click the drop down of Import From Excel & click Import from CSV
-  * Click 'Choose File'
-  * Open the _PowerPlatform-CleanlinessSolution.zip_ unzipped folder from your desktop and select the _Sample Job Templates.csv_
-  * Click Next
-  * If you desire, Choose to 'Allow Duplicates'
-  * Click 'Review Mapping'
-  * Map the column names to the correct Fields, the names must match exactly
-  * For the 'Source Fields' that say '(Do Not Modify)' Map them to 'Ignore'
-  * Click 'Finish Import'
-* To setup you own master data, click + New to create a new Job Template
+To Load Sample Data into the system:
+
+* Within the Cleanliness Management app, Click the drop down of Import From Excel & click Import from CSV
+* Click 'Choose File'
+* Open the _PowerPlatform-CleanlinessSolution.zip_ unzipped folder from your desktop and select the _Sample Job Templates.csv_
+* Click Next
+* If you desire, Choose to 'Allow Duplicates'
+* Click 'Review Mapping'
+* Map the 'Source Fields' to match the image below, the fields that say '(Do Not Modify)' Map them to 'Ignore'
+* Click 'Finish Import'
+
+To setup you own Master Data: 
+* Click + New to create a new Job Template
 * Enter in General information of the job
 * Enter in Frequency Scheduling information to define when during the week the job will be performed
   * This set is critical, the “Schedule Daily Jobs” flow will use this information to determine when to create an instance of this Job Template and how many of them to create
@@ -196,12 +197,20 @@ _Note: Identical Jobs in different areas of the store must be created as separat
 
 ### 4. Configure the Template Tasks to fit your needs
 * Click Task Templates from the site map on the left
-* If you wish to use sample data import the excel file
-  * Click [Sample Task Templates](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/Sample%20Task%20Templates.xlsx?raw=true)
-to download the file below
-  * Within the Cleanliness Management app, Click Import From Excel
-  * Select the downloaded file for import
-* To setup you own master data, click + New to create a new Task Template
+To Load Sample Data into the system:
+
+* Within the Cleanliness Management app, Click the drop down of Import From Excel & click Import from CSV
+* Click 'Choose File'
+* Open the _PowerPlatform-CleanlinessSolution.zip_ unzipped folder from your desktop and select the _Sample Task Templates.csv_
+* Click Next
+* If you desire, Choose to 'Allow Duplicates'
+* Click 'Review Mapping'
+* Map the 'Source Fields' to match the image below, the fields that say '(Do Not Modify)' Map them to 'Ignore'
+  * Click 'Finish Import'
+
+To setup you own master data
+
+* Click + New to create a new Task Template
 * Enter in the General Information
   * Enter a Job Template ID, this links the Task Template  to a Job Template
 * Enter in instructions associated with completing the task
@@ -209,6 +218,22 @@ to download the file below
 * Save and Close
 
 _Note: Identical tasks for different jobs must be created as separate Task Templates. (EX: two task templates must be created for scrubbing windows at the front entrance and at the common area)_
+
+### 5.	Configure the feedback data
+* Navigate to the Feedback screen by selecting from the Site Map on the left
+
+To Load Sample Data into the system:
+
+* Within the Cleanliness Management app, Click the drop down of Import From Excel & click Import from CSV
+* Click 'Choose File'
+* Open the _PowerPlatform-CleanlinessSolution.zip_ unzipped folder from your desktop and select the _Sample Feedback Data.csv_
+* Click Next
+* If you desire, Choose to 'Allow Duplicates'
+* Click 'Review Mapping'
+* Map the 'Source Fields' to match the image below, the fields that say '(Do Not Modify)' Map them to 'Ignore'
+* Click 'Finish Import'
+
+_Note: Typically, Feedback Data will be generated from customer in the Feedback Kiosk App and from employees from the Employee App
 
 ## Configure Flows and Business Processes    
 
@@ -235,7 +260,7 @@ _Note: Identical tasks for different jobs must be created as separate Task Templ
 * Search for make.powerapps.com in a web browser and log in
 * Click the gear in the top right
 * Click Admin Center
-* Select your enrivonment
+* Select your environment
 * Copy the Environment URL
 
 ![Environment URL](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Environment%20URL.png)
