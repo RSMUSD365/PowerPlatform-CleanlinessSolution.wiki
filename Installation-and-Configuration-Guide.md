@@ -7,8 +7,8 @@
     * License: Power BI Pro
 
 ### Applications Installed with Solution
-* Feedback Kiosk App - customer feedback collection
-* Employee App - employees view, claim & complete jobs
+* Feedback Kiosk App - collect customer feedback at select areas throughout the store
+* Employee App - employees view, claim & complete jobs as well as report incidents and provide feedback to the manager
 * Management App - manage work areas, jobs and users with visibility over the current state of the store
 
 ## Power App Installation and Configuration Instructions
@@ -43,9 +43,10 @@ Note: some warnings may display and will be resolved using this guide.
 
 Cleanliness will now be a solution within your environments Power Apps > Solutions
 
-## Define Security Roles and Share with Users
+## Define Security Roles and Share Applications with Users
 * Cleanliness - Manager: has access to all three applications
 * Cleanliness - Employee: has access to the Employee App & the Feedback Kiosk App
+
 ### 1. Add employees user accounts to their designated Security Roles
 
 * Within the Cleanliness solution click the gear in the top right of Power Apps
@@ -60,8 +61,8 @@ Cleanliness will now be a solution within your environments Power Apps > Solutio
 * Select a Role Name and click Ok
 
 ### 2. Share the Employee App and Feedback Kiosk App with your employee's user accounts
-
-* Within the Cleanliness solution select the application you wish to share 
+The manager will have to share every app with every user. An app can be shared with multiple users at one time. 
+* Within the Cleanliness solution check the application you wish to share 
 * Click Share in the top pane
 
 ![Share an App](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/ShareApp.png)
