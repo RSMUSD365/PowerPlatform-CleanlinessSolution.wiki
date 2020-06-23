@@ -41,7 +41,7 @@ Note: some warnings may display and will be resolved using this guide.
 
 * Click 'Close'
 
-Cleanliness will now be a solution within your environments Power Apps - Solutions
+Cleanliness will now be a solution within your environments Power Apps > Solutions
 
 ## Define Security Roles and Share with Users
 * Cleanliness - Manager: has access to all three applications
