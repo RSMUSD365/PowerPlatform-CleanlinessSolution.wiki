@@ -255,6 +255,7 @@ _Note: Typically, Feedback Data will be generated from customer in the Feedback 
 * Click “Done”
 
 ## Install Power BI
+Before you can complete this section ensure [Microsoft Power BI Desktop](https://powerbi.microsoft.com/en-us/downloads/) is installed on your computer
 
 ### 1. Grab your Power Apps Environment URL
 * Search for make.powerapps.com in a web browser and log in
@@ -288,9 +289,13 @@ _Note: Typically, Feedback Data will be generated from customer in the Feedback 
 ![Publish](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Publish.png)
 
 ### 3. Add the report to a Model Driven Dashboard
-* Search for app.powerbi.com in a web browser, select the workspace you just published to, and click 'Reports'
+* Search for app.powerbi.com in a web browser, select the workspace you just published to, and click 'Datasets'
+* Find CleanlinessSolutionPowerBI, click the ellipses, and under Scheduled refresh, set “Keep your data up to date” to On, set “Refresh frequency” to Daily, then select Apply
 
-* Click the Management Dashboard - Feedback report to open
+[Insert Image]
+
+* Return to the workspace and click 'Reports'
+* Click the CleanlinessSolutionPowerBI report to open
 * Select **File > Embed** and copy the https:// link
 
 ![Embed Power BI](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Embed%20Power%20BI.png)
@@ -300,13 +305,13 @@ _Note: Typically, Feedback Data will be generated from customer in the Feedback 
 
 ![Admin Center](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Admin%20Center.png)
 
-* Next select **Settings > Product > Features > Embedded content set Power BI visualization embedding** to On, then click Save and return to the Cleanliness solution
-* Select the dashboard or add a new dashboard by selecting **New > Dashboard**
-* Click Iframe
+* Next select **Settings > Product > Features > Embedded content set Power BI visualization embedding** to On
+* Click Save and return to the Cleanliness solution
+* Select 'Cleanliness - Manager Dashboard'
+* Select the existing Iframe
 
-![Insert Iframe](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Iframe.png)
+[Insert Image]
 
-* Name and Label the Iframe
 * Paste the https:// link that was copied from the embed link from app.powerbi.com
 * Click Ok
 * Save and Close the Dashboard Editor
