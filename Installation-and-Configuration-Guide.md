@@ -88,8 +88,8 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 ![Copy App ID](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/CopyAppID.png)
 
 ### 2. Configure a connection for Send Push Notification for one-time Jobs
-* Click the Cleanliness Solution    
-* Click the “Send Push Notification for one-time Jobs” flow 
+* Click to navigate back to the Cleanliness solution    
+* Click to open the “Send Push Notification for one-time Jobs” flow 
 * Click the Edit button on the Power Automate screen  
 
 ![Edit Flow 1](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/EditFlow_1.png)
@@ -103,11 +103,11 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 
 ![Name Flow Connection](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/NameFlowConnection.png)
 
-* Configure the Common Data Service (current environment) by clicking the + symbol. The page will navigate away and refresh with both connectors showing as connected.
+* Configure the Common Data Service (current environment) by clicking the + symbol. The page will navigate away and refresh with both connectors showing as connected. This can be verified with a green check seen within the connection.
 * Click Continue to complete the setup of the connections and then Save to finish configuring the Flow
 * Close the window for the “Send Push Notification for one-time Jobs” to return to the Cleanliness solution screen
 ### 3. Edit the “Schedule Daily Jobs” flow and verify the connections are setup for Common Data Service (Current Environment)    
-* Click the Cleanliness Solution
+* Click to navigate back to the Cleanliness solution
 * Click the “Schedule Daily Jobs” flow 
 * Click Continue on the Connection screen; ensure the connection is within the current environment and the current environment is where the solution was imported to
   * The red arrow points to the current environment
