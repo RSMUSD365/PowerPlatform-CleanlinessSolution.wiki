@@ -7,9 +7,9 @@
     * License: Power BI Pro
 
 ### Applications Installed with Solution
-* Feedback Kiosk App - collect customer feedback at select areas throughout the store
-* Employee App - employees view, claim & complete jobs as well as report incidents and provide feedback to the manager
-* Management App - manage work areas, jobs and users with visibility over the current state of the store
+* Feedback Kiosk App: collect customer feedback at select areas throughout the store
+* Employee App: employees view, claim & complete jobs as well as report incidents and provide feedback to the manager
+* Management App: manage work areas, jobs and users with visibility over the current state of the store
 
 ## Power App Installation Instructions
 ### 1. Install the solution into your environment
