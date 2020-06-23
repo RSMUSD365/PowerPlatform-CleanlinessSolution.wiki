@@ -70,7 +70,7 @@ Cleanliness will now be a solution within your environments Power Apps > Solutio
 ![Security Roles](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Security%20Roles%20Users.png)
 
 ### 2. Share applications with store employee and store manager user accounts, as noted in each security role
-The manager will have to share every app with every user. An app can be shared with multiple users at one time. 
+The manager will have to share every app with every employees user account. An app can be shared with multiple users at one time. 
 * Within the Cleanliness solution check the application you wish to share 
 * Click Share in the top pane
 
