@@ -43,13 +43,12 @@ Note: some warnings may display and will be resolved using this guide
 
 Cleanliness will now be a solution within your environments Power Apps > Solutions
 
-### To Navigate to the Cleanliness solution:
+**To Navigate to the Cleanliness solution:**
 * Open 'Solutions' in the left pane of the Power Apps environment
 * Check 'Cleanliness'
 * Select 'Edit'
 
 ![Solution Navigation](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Cleanliness%20Solution%20Nav.png)
-
 
 ## Define Security Roles and Share Applications with Users
 * Cleanliness - Manager: will need access to all three applications
