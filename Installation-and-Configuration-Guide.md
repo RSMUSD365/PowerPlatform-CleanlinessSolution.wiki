@@ -90,8 +90,7 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 
 ### 1. Get the App ID for the Employee App
   * Search for make.powerapps.com in a web browser
-  * Click Solutions
-  * Click the Cleanliness solution
+  * Navigate to the Cleanliness solution
   * Click Employee App
   * On the detail screen copy the App ID, you will need it in the next section
 
@@ -116,14 +115,20 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 * Configure the Common Data Service (current environment) by clicking the + symbol; The page will navigate away and refresh with both connectors showing as connected
   * This can be verified when a green check is seen within the connection
   * If the page does not refresh you will need to 'Sign In' using your account information
-* Click Continue to complete the setup of the connections
-* Click Save to finish configuring the Flow
-* Return to the edit screen of the flow
-* Click Turn On
+* Click 'Continue' to complete the setup of the connections
 
-[Insert Image]
+![Flow Continue Verify](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Flow%20Continue%20%26%20Verify.png)
 
-* Verify a connection has been made by viewing the account in Connections; The account should be the same as the account you logged in and downloaded the solution with 
+* Click 'Save' to finish configuring the Flow
+* Return to the previous screen
+* Click Turn On, this will turn the flow on so it's ready for use
+
+![Flow On](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Flow%20On.png)
+
+* Verify a connection has been made by viewing the account in Connections; The account should be the same as the account you logged in and downloaded the solution with. Reference Image below for conformation.
+
+![Verify Connection](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Verify%20Flow%20Connection.png)
+
 * Close the window for the “Send Push Notification for one-time Jobs” to return to the Cleanliness solution screen
 ### 3. Edit the “Schedule Daily Jobs” flow and verify the connections are setup for Common Data Service (Current Environment)    
 * Click to navigate back to the Cleanliness solution
