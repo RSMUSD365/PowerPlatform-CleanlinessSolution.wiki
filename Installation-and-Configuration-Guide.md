@@ -105,9 +105,14 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 
 * Configure the Common Data Service (current environment) by clicking the + symbol; The page will navigate away and refresh with both connectors showing as connected
   * This can be verified when a green check is seen within the connection
+_Note: if the page does not refresh you will need to Sign In to 
 * Click Continue to complete the setup of the connections
 * Click Save to finish configuring the Flow
 * Return to the edit screen of the flow
+* Click Turn On
+
+[Insert Image]
+
 * Verify a connection has been made by viewing the account in Connections; The account should be the same as the account you logged in and downloaded the solution with 
 * Close the window for the “Send Push Notification for one-time Jobs” to return to the Cleanliness solution screen
 ### 3. Edit the “Schedule Daily Jobs” flow and verify the connections are setup for Common Data Service (Current Environment)    
@@ -129,7 +134,7 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 
 ### 5. Turn on all flows
 Once all flows connections have been created & verified the flows can be turned on and ready for use
-* Within the Cleanliness Solution select the ellipis (...) of the flow
+* Within the Cleanliness Solution select the ellipsis (...) of the flow
 * Click Turn On
 
 ## Load Sample Data or Setup Master Data
