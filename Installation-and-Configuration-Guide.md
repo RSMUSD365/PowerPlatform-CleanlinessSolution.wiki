@@ -212,12 +212,14 @@ If you installed an unmanaged solution:
 ![Do Not Modify](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Do%20Not%20Modify%20-%20CSV.png)
 
 * Click 'Finish Import'
+
 **To setup you own Master Data: **
 * Click + New to create a new Area
 * Enter the General Information about the Area
 * Click 'Save and Close'
 ### 3. Configure the Job Templates
 * Click Job Templates from the site map on the left
+
 **To Load Sample Data into the system:**
 * Within the Cleanliness Management app, Click the drop down of Import From Excel & click Import from CSV
 * Click 'Choose File'
@@ -239,6 +241,7 @@ _Note: Identical Jobs in different areas of the store must be created as separat
 
 ### 4. Configure the Template Tasks to fit your needs
 * Click Task Templates from the site map on the left
+
 **To Load Sample Data into the system:**
 * Within the Cleanliness Management app, Click the drop down of Import From Excel & click Import from CSV
 * Click 'Choose File'
@@ -261,6 +264,7 @@ _Note: Identical tasks for different jobs must be created as separate Task Templ
 
 ### 5.	Configure the feedback data
 * Navigate to the Feedback screen by selecting from the Site Map on the left
+
 **To Load Sample Data into the system:**
 * Within the Cleanliness Management app, Click the drop down of Import From Excel & click Import from CSV
 * Click 'Choose File'
