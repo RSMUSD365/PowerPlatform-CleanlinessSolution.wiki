@@ -180,38 +180,45 @@ All data will be set up within the Cleanliness Management application.
 The contents of the unzipped file will be used to upload Sample Data
 
 ### 1.	Open the Cleanliness Management application
-* Within the Cleanliness Solution find the Cleanliness Management Application
+* Within the Cleanliness Solution find the Cleanliness Management model driven app
+If you installed a managed solution:
+* Click Cleanliness Management
+* Click Play in the top right
+
+![Play - App Designer](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Play%20Model%20from%20App%20Designer.png)
+
+If you installed an unmanaged solution:
 * Click the 3 ellipsis to the right of the apps 'Display Name' and select 'Play'
 
 ![Open Cleanliness Management](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Open%20Cleanliness%20Management.png)
 
 ### 2.	Configure the work Areas
-* Navigate to the Area screen by selecting from the Site Map on the left
+* Navigate to Areas by selecting from the Site Map on the left
 
 ![Site Map](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/SiteMap.png)
 
-To Load Sample Data into the system:
-
+**To Load Sample Data into the system:**
 * Within the Cleanliness Management app, Click the drop down of Import From Excel & click Import from CSV
 
 ![Import From Excel](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Import%20From%20Excel.png)
 
 * Click 'Choose File'
-* Open the _PowerPlatform-CleanlinessSolution.zip_ unzipped folder from your desktop and select the _Sample Area.csv_
+* Open the _PowerPlatform-CleanlinessSolution-master_ folder from the unzip location and select the _Sample Area.csv_
 * Click Next
-* If you desire, Choose to 'Allow Duplicates'
 * Click 'Review Mapping'
-* Map the 'Source Fields' to match the image below, the fields that say '(Do Not Modify)' Map them to 'Ignore'
-* Click 'Finish Import'
+* Map the 'Source Fields' Name & Description  
+* Map the '(Do Not Modify)' fields to 'Ignore'
 
-To setup you own Master Data: 
+![Do Not Modify](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Do%20Not%20Modify%20-%20CSV.png)
+
+* Click 'Finish Import'
+**To setup you own Master Data: **
 * Click + New to create a new Area
 * Enter the General Information about the Area
-* Save and Close
+* Click 'Save and Close'
 ### 3. Configure the Job Templates
 * Click Job Templates from the site map on the left
-To Load Sample Data into the system:
-
+**To Load Sample Data into the system:**
 * Within the Cleanliness Management app, Click the drop down of Import From Excel & click Import from CSV
 * Click 'Choose File'
 * Open the _PowerPlatform-CleanlinessSolution.zip_ unzipped folder from your desktop and select the _Sample Job Templates.csv_
@@ -221,7 +228,7 @@ To Load Sample Data into the system:
 * Map the 'Source Fields' to match the image below, the fields that say '(Do Not Modify)' Map them to 'Ignore'
 * Click 'Finish Import'
 
-To setup you own Master Data: 
+**To setup you own Master Data:** 
 * Click + New to create a new Job Template
 * Enter in General information of the job
 * Enter in Frequency Scheduling information to define when during the week the job will be performed
@@ -232,8 +239,7 @@ _Note: Identical Jobs in different areas of the store must be created as separat
 
 ### 4. Configure the Template Tasks to fit your needs
 * Click Task Templates from the site map on the left
-To Load Sample Data into the system:
-
+**To Load Sample Data into the system:**
 * Within the Cleanliness Management app, Click the drop down of Import From Excel & click Import from CSV
 * Click 'Choose File'
 * Open the _PowerPlatform-CleanlinessSolution.zip_ unzipped folder from your desktop and select the _Sample Task Templates.csv_
@@ -243,8 +249,7 @@ To Load Sample Data into the system:
 * Map the 'Source Fields' to match the image below, the fields that say '(Do Not Modify)' Map them to 'Ignore'
   * Click 'Finish Import'
 
-To setup you own master data
-
+**To setup you own master data**
 * Click + New to create a new Task Template
 * Enter in the General Information
   * Enter a Job Template ID, this links the Task Template  to a Job Template
@@ -256,9 +261,7 @@ _Note: Identical tasks for different jobs must be created as separate Task Templ
 
 ### 5.	Configure the feedback data
 * Navigate to the Feedback screen by selecting from the Site Map on the left
-
-To Load Sample Data into the system:
-
+**To Load Sample Data into the system:**
 * Within the Cleanliness Management app, Click the drop down of Import From Excel & click Import from CSV
 * Click 'Choose File'
 * Open the _PowerPlatform-CleanlinessSolution.zip_ unzipped folder from your desktop and select the _Sample Feedback Data.csv_
@@ -267,7 +270,6 @@ To Load Sample Data into the system:
 * Click 'Review Mapping'
 * Map the 'Source Fields' to match the image below, the fields that say '(Do Not Modify)' Map them to 'Ignore'
 * Click 'Finish Import'
-
 _Note: Typically, Feedback Data will be generated from customer in the Feedback Kiosk App and from employees from the Employee App
 
 ## Configure Flows and Business Processes    
