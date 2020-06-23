@@ -6,6 +6,11 @@
 * Microsoft Power BI
     * License: Power BI Pro
 
+## Applications Installed with Solution
+* Feedback Kiosk App
+* Employee App
+* Management App
+
 ## Power App Installation and Configuration Instructions
 ### 1. Install the solution into your environment
 * Download the latest Cleanliness release package from GitHub
@@ -39,7 +44,8 @@ Note: some warnings may display and will be resolved using this guide.
 Cleanliness will now be a solution within your environments Power Apps - Solutions
 
 ## Define Security Roles and Share with Users
-
+* Cleanliness - Manager: has access to all three applications
+* Cleanliness - Employee: has access to the Employee App & the Feedback Kiosk App
 ### 1. Add users to the Security Roles: Retail Managers or Retail Employees
 
 * Within the Cleanliness solution click the gear in the top right of Power Apps
