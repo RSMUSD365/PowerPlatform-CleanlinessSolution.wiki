@@ -11,7 +11,7 @@
 * Employee App - employees view, claim & complete jobs as well as report incidents and provide feedback to the manager
 * Management App - manage work areas, jobs and users with visibility over the current state of the store
 
-## Power App Installation and Configuration Instructions
+## Power App Installation Instructions
 ### 1. Install the solution into your environment
 * Download the latest Cleanliness release package from GitHub
 
@@ -103,27 +103,47 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 
 ![Name Flow Connection](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/NameFlowConnection.png)
 
-* Configure the Common Data Service (current environment) by clicking the + symbol. The page will navigate away and refresh with both connectors showing as connected. This can be verified with a green check seen within the connection.
-* Click Continue to complete the setup of the connections and then Save to finish configuring the Flow
+* Configure the Common Data Service (current environment) by clicking the + symbol; The page will navigate away and refresh with both connectors showing as connected
+  * This can be verified when a green check is seen within the connection
+* Click Continue to complete the setup of the connections
+* Click Save to finish configuring the Flow
+* Return to the edit screen of the flow
+* Verify a connection has been made by viewing the account in Connections; The account should be the same as the account you logged in and downloaded the solution with 
 * Close the window for the “Send Push Notification for one-time Jobs” to return to the Cleanliness solution screen
 ### 3. Edit the “Schedule Daily Jobs” flow and verify the connections are setup for Common Data Service (Current Environment)    
 * Click to navigate back to the Cleanliness solution
 * Click the “Schedule Daily Jobs” flow 
-* Click Continue on the Connection screen; ensure the connection is within the current environment and the current environment is where the solution was imported to
-  * The red arrow points to the current environment
-
-![Current Environment](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/CurrentEnvironment.png)
-
-  * If there is no connection, add a connection through the Edit button of the Connections screen (see above)
+* Check to see if a connection has been made by confirming an account is visible in Connections; The account should be the same as the account you logged in and downloaded the solution with 
+  * If there is a connection present, navigate back to the Cleanliness Solution and move to step 4 
+  * If there is no connection present, continue onto the next step
+* Add a connection by clicking Edit
+* Configure the Common Data Service (current environment) by clicking the + symbol
+* Click Continue to complete the setup
 * Click Save on the Schedule Daily Jobs editor screen to finish configuring the flow
+* Refresh the web browser
+* Verify a connection has been made by viewing the account in Connections; The account should be the same as the account you logged in and downloaded the solution with 
 * Close the window for the “Schedule Daily Jobs” to return to the Cleanliness solution screen
 ### 4. Repeat the process of step 3 for the following flows
 * When a Job is Created, Create Tasks from the related Task Template
 * Job Estimated Job Completion Calculation
 
+### 5. Turn on all flows
+Once all flows connections have been created & verified the flows can be turned on and ready for use
+* Within the Cleanliness Solution select the ellipis (...) of the flow
+* Click Turn On
+
 ## Load Sample Data or Setup Master Data
-All data will reside within the Cleanliness Management Application.
-    
+All data will be set up within the Cleanliness Management Application.
+If you wish to use Sample Data follow the instructions below:
+### Download a _.zip_ from Github
+* Click [Cleanliness Solution - Github](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution)
+* Click Clone or Download (in green)
+* Click Download ZIP
+A _PowerPlatform-CleanlinessSolution.zip_ file of files from Github will download to your desktop
+* Find the _PowerPlatform-CleanlinessSolution.zip_ file in your computers downloads and move it to the desired location on your computer
+* Unzip the file
+The contents of the unzipped file will be used to upload Sample Data
+
 ### 1.	Open the Cleanliness Management application
 * Within the Cleanliness Solution find the Cleanliness Management Application
 * Click the 3 ellipsis to the right of the apps 'Display Name' and select 'Play'
@@ -137,16 +157,17 @@ All data will reside within the Cleanliness Management Application.
 
 To Load Sample Data into the system:
 
-* Click [Sample Areas](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/Sample%20Areas.xlsx?raw=true) to download the excel file. Save the file to your desired location.
-
-* Within the Cleanliness Management app, Click Import From Excel
+* Within the Cleanliness Management app, Click the drop down of Import From Excel & click Import from CSV
 
 ![Import From Excel](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Import%20From%20Excel.png)
 
   * Click 'Choose File'
-  * Select the downloaded file for import
+  * Open the _PowerPlatform-CleanlinessSolution.zip_ unzipped folder from your desktop and select the _Sample Area.csv_
   * Click Next
-  * If you desire, Choose to 'Allow Duplicates and 'Review Mapping'
+  * If you desire, Choose to 'Allow Duplicates 
+  * Click 'Review Mapping'
+  * Map the column names to the correct Fields, the names must match exactly
+  * For the 'Source Fields' that say '(Do Not Modify)' Map them to 'Ignore'
   * Click 'Finish Import'
 
 To setup you own Master Data: 
