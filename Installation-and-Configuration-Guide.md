@@ -375,11 +375,10 @@ Before you can complete this section ensure [Microsoft Power BI Desktop](https:/
 ![Select Iframe](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Select%20IFrame.png)
 
 * Delete the contents of the ‘URL’ field and paste in the Embed URL link from the Power BI Report
-
-
-
 * Click 'Ok'
 * Click 'Save' and 'Close'
 * When you have returned to the Solution, click 'Publish all customization's' it the top banner
 
 The Power BI Dashboard will now be viewable in the model driven app: Cleanliness Management
+
+![Confirm Power BI](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Power%20BI%20Confirm.png)
