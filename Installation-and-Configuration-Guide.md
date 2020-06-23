@@ -162,15 +162,21 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 Before moving into the next section confirm all flows have been turned on
 
 ## Load Sample Data or Setup Master Data
-All data will be set up within the Cleanliness Management Application.
-If you wish to use Sample Data follow the instructions below:
-### Download a _.zip_ from Github
+All data will be set up within the Cleanliness Management application.
+
+### If you wish to use Sample Data follow the instructions below:
+**Download a _.zip_ from Github**
 * Click [Cleanliness Solution - Github](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution)
 * Click Clone or Download (in green)
 * Click Download ZIP
-A _PowerPlatform-CleanlinessSolution.zip_ file of files from Github will download to your desktop
-* Find the _PowerPlatform-CleanlinessSolution.zip_ file in your computers downloads and move it to the desired location on your computer
-* Unzip the file
+  * A _PowerPlatform-CleanlinessSolution-master.zip_ of files from Github will download to your desktop
+* Find the _PowerPlatform-CleanlinessSolution.zip_ file in your computer downloads and move it to the desired location on your computer
+* Right click the .zip
+* Click 'WinZip'
+* Click 'Unzip to Here'
+* A folder _PowerPlatform-CleanlinessSolution-master_ will appear in the location of the Unzip
+![Unzip](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Unzip%20File.png)
+
 The contents of the unzipped file will be used to upload Sample Data
 
 ### 1.	Open the Cleanliness Management application
