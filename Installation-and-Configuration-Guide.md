@@ -48,6 +48,12 @@ Cleanliness will now be a solution within your environments Power Apps > Solutio
 * Cleanliness - Employee: will need access to the Employee App & the Feedback Kiosk App
 
 ### 1. Add employees user accounts to their designated Security Roles
+To Navigate to the Cleanliness solution:
+* Open 'Solutions' in the left pane of the Power Apps environment
+* Check 'Cleanliness'
+* Select 'Edit'
+
+![Solution Navigation](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Cleanliness%20Solution%20Nav.png)
 
 * Within the Cleanliness solution click the gear in the top right of Power Apps
 
@@ -59,6 +65,8 @@ Cleanliness will now be a solution within your environments Power Apps > Solutio
 * Check the box for the user
 * Click Manage Roles
 * Select a Role Name and click Ok
+
+![Security Roles](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Security%20Roles%20Users.png)
 
 ### 2. Share applications with store employee and store manager user accounts, as noted in each security role
 The manager will have to share every app with every user. An app can be shared with multiple users at one time. 
