@@ -9,7 +9,7 @@
 ### Applications Installed with Solution
 * Feedback Kiosk App: collect customer feedback at select areas throughout the store
 * Employee App: employees view, claim & complete jobs as well as report incidents and provide feedback to the manager
-* Management App: manage work areas, jobs and users with visibility over the current state of the store
+* Management App: manage work areas, jobs and employees with visibility over the current state of the store
 
 ## Power App Installation Instructions
 ### 1. Install the solution into your environment
