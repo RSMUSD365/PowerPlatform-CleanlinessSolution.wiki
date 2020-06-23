@@ -1,15 +1,15 @@
 # Cleanliness Installation and Configuration Guide
 
-## Required Technologies
+### Required Technologies
 * Microsoft Power Apps
 * Microsoft Power Automate
 * Microsoft Power BI
     * License: Power BI Pro
 
-## Applications Installed with Solution
-* Feedback Kiosk App
-* Employee App
-* Management App
+### Applications Installed with Solution
+* Feedback Kiosk App - customer feedback collection
+* Employee App - employees view, claim & complete jobs
+* Management App - manage work areas, jobs and users with visibility over the current state of the store
 
 ## Power App Installation and Configuration Instructions
 ### 1. Install the solution into your environment
@@ -46,7 +46,7 @@ Cleanliness will now be a solution within your environments Power Apps > Solutio
 ## Define Security Roles and Share with Users
 * Cleanliness - Manager: has access to all three applications
 * Cleanliness - Employee: has access to the Employee App & the Feedback Kiosk App
-### 1. Add users to the Security Roles: Retail Managers or Retail Employees
+### 1. Add employees user accounts to their designated Security Roles
 
 * Within the Cleanliness solution click the gear in the top right of Power Apps
 
