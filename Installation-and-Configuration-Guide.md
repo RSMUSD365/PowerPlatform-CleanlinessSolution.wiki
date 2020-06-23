@@ -97,7 +97,7 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 ![Copy App ID](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/CopyAppID.png)
 
 ### 2. Configure a connection for Send Push Notification for one-time Jobs
-* Click to navigate back to the Cleanliness solution    
+* Begin in the Cleanliness solution    
 * Click to open the “Send Push Notification for one-time Jobs” flow 
 * Click the Edit button on the Power Automate screen  
 
@@ -121,6 +121,7 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 
 * Click 'Save' to finish configuring the Flow
 * Return to the previous screen
+* Refresh the browser
 * Click Turn On, this will turn the flow on so it's ready for use
 
 ![Flow On](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Flow%20On.png)
@@ -129,9 +130,10 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 
 ![Verify Connection](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Verify%20Flow%20Connection.png)
 
-* Close the window for the “Send Push Notification for one-time Jobs” to return to the Cleanliness solution screen
-### 3. Edit the “Schedule Daily Jobs” flow and verify the connections are setup for Common Data Service (Current Environment)    
+* Close the tab for the “Send Push Notification for one-time Jobs”
 * Click to navigate back to the Cleanliness solution
+### 3. Configure a connection for the  “Schedule Daily Jobs” flow   
+* Begin in the Cleanliness solution
 * Click the “Schedule Daily Jobs” flow 
 * Establish a connection with the Current Environment
   * An established connection can be seen in the red box below
@@ -147,8 +149,9 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
    * If there is a green check mark that means the connection has been established
 * Click 'Continue'
 * Click 'Save'
-* Click back in the web browser
+* Return to the previous page
 * Refresh the browser
+* Click 'Turn On', if the flow is already on move to the next step 
 * Verify the connection was established by viewing Connections
   * The account should be the same as the account you logged in and downloaded the solution with 
 * Close the window for the “Schedule Daily Jobs” to return to the Cleanliness solution screen
@@ -156,10 +159,7 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 * When a Job is Created, Create Tasks from the related Task Template
 * Job Estimated Job Completion Calculation
 
-### 5. Turn on all flows
-Once all flows connections have been created & verified the flows can be turned on and ready for use
-* Within the Cleanliness Solution select the ellipsis (...) of the flow
-* Click Turn On
+Before moving into the next section confirm all flows have been turned on
 
 ## Load Sample Data or Setup Master Data
 All data will be set up within the Cleanliness Management Application.
