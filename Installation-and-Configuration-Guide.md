@@ -105,7 +105,7 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 
 * Configure the Common Data Service (current environment) by clicking the + symbol; The page will navigate away and refresh with both connectors showing as connected
   * This can be verified when a green check is seen within the connection
-_Note: if the page does not refresh you will need to Sign In to 
+  * If the page does not refresh you will need to 'Sign In' using your account information
 * Click Continue to complete the setup of the connections
 * Click Save to finish configuring the Flow
 * Return to the edit screen of the flow
@@ -118,15 +118,24 @@ _Note: if the page does not refresh you will need to Sign In to
 ### 3. Edit the “Schedule Daily Jobs” flow and verify the connections are setup for Common Data Service (Current Environment)    
 * Click to navigate back to the Cleanliness solution
 * Click the “Schedule Daily Jobs” flow 
-* Check to see if a connection has been made by confirming an account is visible in Connections; The account should be the same as the account you logged in and downloaded the solution with 
-  * If there is a connection present, navigate back to the Cleanliness Solution and move to step 4 
-  * If there is no connection present, continue onto the next step
-* Add a connection by clicking Edit
+* Establish a connection with the Current Environment
+  * An established connection can be seen in the red box below
+  * The current environment is indicated by the red arrow
+* If there is a connection present, navigate back to the Cleanliness Solution and move to step 4 
+* If there is no connection present, continue onto the next step 
+
+![Connected Flow](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/CurrentEnvironment.png)
+
+* Click 'Edit'
 * Configure the Common Data Service (current environment) by clicking the + symbol
-* Click Continue to complete the setup
-* Click Save on the Schedule Daily Jobs editor screen to finish configuring the flow
-* Refresh the web browser
-* Verify a connection has been made by viewing the account in Connections; The account should be the same as the account you logged in and downloaded the solution with 
+   * If the page does not refresh you will need to 'Sign In' using your account information
+   * If there is a green check mark that means the connection has been established
+* Click 'Continue'
+* Click 'Save'
+* Click back in the web browser
+* Refresh the browser
+* Verify the connection was established by viewing Connections
+  * The account should be the same as the account you logged in and downloaded the solution with 
 * Close the window for the “Schedule Daily Jobs” to return to the Cleanliness solution screen
 ### 4. Repeat the process of step 3 for the following flows
 * When a Job is Created, Create Tasks from the related Task Template
