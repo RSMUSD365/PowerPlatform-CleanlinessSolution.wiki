@@ -37,10 +37,8 @@ Note: some warnings may display and will be resolved using this guide.
 * Click 'Next'
 * Click 'Next'
 * Click 'Import'
-
-![Import](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Import.png)
-
 * Click 'Close'
+[Close Import Solution](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Close%20Import%20Solution.png)
 
 Cleanliness will now be a solution within your environments Power Apps > Solutions
 
