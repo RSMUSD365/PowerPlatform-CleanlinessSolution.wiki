@@ -44,8 +44,8 @@ Note: some warnings may display and will be resolved using this guide.
 Cleanliness will now be a solution within your environments Power Apps > Solutions
 
 ## Define Security Roles and Share Applications with Users
-* Cleanliness - Manager: has access to all three applications
-* Cleanliness - Employee: has access to the Employee App & the Feedback Kiosk App
+* Cleanliness - Manager: will need access to all three applications
+* Cleanliness - Employee: will need access to the Employee App & the Feedback Kiosk App
 
 ### 1. Add employees user accounts to their designated Security Roles
 
@@ -60,7 +60,7 @@ Cleanliness will now be a solution within your environments Power Apps > Solutio
 * Click Manage Roles
 * Select a Role Name and click Ok
 
-### 2. Share the Employee App and Feedback Kiosk App with your employee's user accounts
+### 2. Share applications with store employee and store manager user accounts, as noted in each security role
 The manager will have to share every app with every user. An app can be shared with multiple users at one time. 
 * Within the Cleanliness solution check the application you wish to share 
 * Click Share in the top pane
