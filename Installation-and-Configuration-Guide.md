@@ -213,7 +213,7 @@ If you installed an unmanaged solution:
 
 * Click 'Finish Import'
 
-**To setup you own Master Data: **
+**To setup you own Master Data:**
 * Click + New to create a new Area
 * Enter the General Information about the Area
 * Click 'Save and Close'
@@ -225,9 +225,13 @@ If you installed an unmanaged solution:
 * Click 'Choose File'
 * Open the _PowerPlatform-CleanlinessSolution.zip_ unzipped folder from your desktop and select the _Sample Job Templates.csv_
 * Click Next
-* If you desire, Choose to 'Allow Duplicates'
 * Click 'Review Mapping'
-* Map the 'Source Fields' to match the image below, the fields that say '(Do Not Modify)' Map them to 'Ignore'
+* Map the 'Source Fields' to match the image below
+* Map the 'Reoccurs Every X Minute'
+* Map the '(Do Not Modify)' fields to 'Ignore'
+
+![Job Template Mapping](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Job%20Templates%20Mapping.png)
+
 * Click 'Finish Import'
 
 **To setup you own Master Data:** 
@@ -247,10 +251,13 @@ _Note: Identical Jobs in different areas of the store must be created as separat
 * Click 'Choose File'
 * Open the _PowerPlatform-CleanlinessSolution.zip_ unzipped folder from your desktop and select the _Sample Task Templates.csv_
 * Click Next
-* If you desire, Choose to 'Allow Duplicates'
 * Click 'Review Mapping'
-* Map the 'Source Fields' to match the image below, the fields that say '(Do Not Modify)' Map them to 'Ignore'
-  * Click 'Finish Import'
+* Map the 'Source Fields' to match the image below
+* Map the '(Do Not Modify)' fields to 'Ignore'
+
+![Task Template Mapping](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Task%20Template%20Mapping.png)
+
+* Click 'Finish Import'
 
 **To setup you own master data**
 * Click + New to create a new Task Template
@@ -272,7 +279,11 @@ _Note: Identical tasks for different jobs must be created as separate Task Templ
 * Click Next
 * If you desire, Choose to 'Allow Duplicates'
 * Click 'Review Mapping'
-* Map the 'Source Fields' to match the image below, the fields that say '(Do Not Modify)' Map them to 'Ignore'
+* Map the 'Source Fields' to match the image below
+* Map the '(Do Not Modify)' fields to 'Ignore'
+
+![Feedback Mapping](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Feedback%20CSV.png)
+
 * Click 'Finish Import'
 _Note: Typically, Feedback Data will be generated from customer in the Feedback Kiosk App and from employees from the Employee App
 
