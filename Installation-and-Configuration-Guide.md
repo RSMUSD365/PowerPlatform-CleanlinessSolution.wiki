@@ -347,7 +347,7 @@ Before you can complete this section ensure [Microsoft Power BI Desktop](https:/
 ![Publish](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Publish.png)
 
 ### 3. Add the report to a Model Driven Dashboard
-* Search for [Power BI](app.powerbi.com) in a web browser, select the workspace you just published to, and click 'Datasets'
+* Search for [Power BI](https://app.powerbi.com) in a web browser, select the workspace you just published to, and click 'Datasets'
 * Find CleanlinessSolutionPowerBI, click the ellipses, and under Scheduled refresh, set “Keep your data up to date” to On, set “Refresh frequency” to Daily, then select Apply
 
 [Insert Image]
