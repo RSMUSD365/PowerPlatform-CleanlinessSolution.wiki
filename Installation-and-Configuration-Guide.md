@@ -26,7 +26,7 @@ Note: an unmanaged solution can be edited and exported, while a managed solution
 
 ![Choose File](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/ChooseFile.png)
 
-Note: a warning will display to advise on the type of solution that was imported
+Note: some warnings may display and will be resolved using this guide.
 * Click Downloaded Solution File
 * Click 'Next'
 * Click 'Next'
