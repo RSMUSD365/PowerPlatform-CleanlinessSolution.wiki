@@ -164,7 +164,7 @@ To Load Sample Data into the system:
   * Click 'Choose File'
   * Open the _PowerPlatform-CleanlinessSolution.zip_ unzipped folder from your desktop and select the _Sample Area.csv_
   * Click Next
-  * If you desire, Choose to 'Allow Duplicates 
+  * If you desire, Choose to 'Allow Duplicates'
   * Click 'Review Mapping'
   * Map the column names to the correct Fields, the names must match exactly
   * For the 'Source Fields' that say '(Do Not Modify)' Map them to 'Ignore'
@@ -177,10 +177,15 @@ To setup you own Master Data:
 ### 3. Configure the Job Templates
 * Click Job Templates from the site map on the left
 * If you wish to use sample data import the excel file
-  * Click [Sample Job Templates](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/Sample%20Job%20Templates.xlsx?raw=true)
-to download the file below
-  * Within the Cleanliness Management app, Click Import From Excel
-  * Select the downloaded file for import
+  * Click the drop down of Import From Excel & click Import from CSV
+  * Click 'Choose File'
+  * Open the _PowerPlatform-CleanlinessSolution.zip_ unzipped folder from your desktop and select the _Sample Job Templates.csv_
+  * Click Next
+  * If you desire, Choose to 'Allow Duplicates'
+  * Click 'Review Mapping'
+  * Map the column names to the correct Fields, the names must match exactly
+  * For the 'Source Fields' that say '(Do Not Modify)' Map them to 'Ignore'
+  * Click 'Finish Import'
 * To setup you own master data, click + New to create a new Job Template
 * Enter in General information of the job
 * Enter in Frequency Scheduling information to define when during the week the job will be performed
