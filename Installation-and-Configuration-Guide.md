@@ -42,7 +42,8 @@ Two options for downloading the solution are available:
 * Cleanliness_1_0_0_9_managed.zip
 * Cleanliness_1_0_0_10_unmanaged.zip
 
-Note: an unmanaged solution can be edited but when the solution is deleted the individual components, such as an application, remain and are required to be individually deleted.
+An unmanaged solution can be edited but when the solution is deleted the individual components, such as an application, remain and are required to be individually deleted.
+
 A managed solution cannot be edited and can only be added onto with the import of other solutions. When the solution is deleted all components are removed.
 
 If you would like to learn more about which solution is right for you read Microsoft's [Introduction to Solutions](https://docs.microsoft.com/en-us/powerapps/developer/common-data-service/introduction-solutions#managed-and-unmanaged-solutions) documentation.” 
@@ -51,7 +52,7 @@ If you would like to learn more about which solution is right for you read Micro
 
 ![Choose File](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/ChooseFile.png)
 
-Note: some warnings may display and will be resolved using this guide
+_Note: some warnings may display and will be resolved using this guide_
 * Click the downloaded solution file
 * Click 'Next'
 * Click 'Next'
@@ -91,9 +92,9 @@ Cleanliness will now be a solution within your environments Power Apps > Solutio
 
 ### 2. Share applications with store employee and store manager user accounts, as noted in each security role
 The manager will have to share every app with every employees user account. An app can be shared with multiple users at one time. 
-* Enter the installiation environment
-* Click 'Apps in the left pane
-* Click the ellepsis (...) of the app you wish to share
+* Enter the installation environment
+* Click 'Apps' in the left pane
+* Click the ellipses (...) of the app you wish to share
 * Click 'Share'
 
 ![Share an App](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/2020-06-24%2010_57_31-.png)
@@ -227,6 +228,7 @@ If you installed an unmanaged solution:
 * Enter the General Information about the Area
 * Click 'Save and Close'
 ### 3. Configure the Job Templates
+The Job Templates data is used by the flow 'Schedule Daily Jobs' to create instances within the Jobs entity. To run the flow, data will need to be input into Job Templates.
 * Click Job Templates from the site map on the left
 
 **To Load Sample Data into the system:**
@@ -279,6 +281,7 @@ _Note: Identical Jobs in different areas of the store must be created as separat
 _Note: Identical tasks for different jobs must be created as separate Task Templates. (EX: two task templates must be created for scrubbing windows at the front entrance and at the common area)_
 
 ### 5.	Configure the feedback data
+The Feedback data is used to make the Power BI graphs. To see the Power BI visuals data will need to be input into Feedbacks.
 * Navigate to the Feedback screen by selecting from the Site Map on the left
 
 **To Load Sample Data into the system:**
