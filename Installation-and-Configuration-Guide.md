@@ -93,7 +93,6 @@ Cleanliness will now be a solution within your environments Power Apps > Solutio
 ### 2. Share applications with store employee and store manager user accounts, as noted in each security role
 The manager will have to share every app with every employees user account. An app can be shared with multiple users at one time. 
 
-To share an apps within an unmanaged solution:
 * Enter the installation environment
 * Click 'Apps' in the left pane
 * Click the ellipses (...) of the app you wish to share
@@ -106,7 +105,7 @@ To share an apps within an unmanaged solution:
 * Check if you would like the user to be a Co-owner of the app
 * Click 'Share'
 
-To share apps within a managed solution:
+Another method of sharing is to share the apps within the solution. To do so:
 * Enter the Cleanliness solution
 * Click the app you with to share, the details of the app will open
 * Select 'Share' in the top pane
