@@ -21,7 +21,8 @@
   * [Cleanliness_1_0_0_10_unmanaged.zip](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/Cleanliness_1_0_0_10_unmanaged.zip?raw=true)
 
 
-Note: an unmanaged solution can be edited and exported, while a managed solution can not be edited or exported, only added onto with other solutions. If you would like to learn more about which solution is right for you read Microsoft's [Introduction to Solutions](https://docs.microsoft.com/en-us/powerapps/developer/common-data-service/introduction-solutions#managed-and-unmanaged-solutions) documentation. We recommend using the unmanaged solution.
+Note: an unmanaged solution can be edited and exported, while a managed solution can not be edited or exported, only added onto with other solutions. If you would like to learn more about which solution is right for you read Microsoft's [Introduction to Solutions](https://docs.microsoft.com/en-us/powerapps/developer/common-data-service/introduction-solutions#managed-and-unmanaged-solutions) documentation. 
+We recommend using the unmanaged solution.
 
 * Login to [Power Apps](https://make.powerapps.com) with your licensed Power Apps account 
 * Click Solutions in the left pane, and then click 'Import' in the top pane
