@@ -20,9 +20,12 @@
 * Click [Cleanliness Solution - Github](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution)
 * Click Clone or Download (in green)
 * Click Download ZIP
-  * A _PowerPlatform-CleanlinessSolution-master.zip_ of files from Github will download to your desktop
-* Find the _PowerPlatform-CleanlinessSolution.zip_ file in your computer downloads and move it to the desired location on your computer
-* Right click the .zip
+  * A _PowerPlatform-CleanlinessSolution-master.zip_ of files from Github will download to your computer
+
+![Github ZIP](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Download%20Zip.png)
+
+* Find the _PowerPlatform-CleanlinessSolution.zip_ file in your computers downloads and move it to the desired location on your computer
+* Right click the .zip file
 * Click 'WinZip'
 * Click 'Unzip to Here'
 * A folder _PowerPlatform-CleanlinessSolution-master_ will appear in the location of the Unzip
