@@ -187,8 +187,6 @@ Before moving into the next section confirm all flows have been turned on
 ## Load Sample Data or Setup Master Data
 All data will be set up within the Cleanliness Management application.
 
-### If you wish to use Sample Data follow the instructions below:
-
 ### 1.	Open the Cleanliness Management application
 * Within the Cleanliness Solution find the Cleanliness Management model driven app
 If you installed a managed solution:
