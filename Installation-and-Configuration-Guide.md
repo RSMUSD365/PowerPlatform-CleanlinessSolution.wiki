@@ -61,7 +61,7 @@ Cleanliness will now be a solution within your environments Power Apps > Solutio
 ![Power Apps Gear - Settings](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/PowerAps%20Gear.png)
 
 * Click 'Advanced Settings'
-* Click the 'Settings' drop down arrow and select Security
+* Click the 'Settings' drop down arrow and select 'Security'
 * Click 'Users'
 * Check the box for the user
 * Click 'Manage Roles'
