@@ -24,24 +24,28 @@
 
 ![Github ZIP](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Github%20Solution%20Zip.png)
 
-* Find the _PowerPlatform-CleanlinessSolution.zip_ file in your computers downloads and move it to the desired location on your computer
+* Find the _PowerPlatform-CleanlinessSolution-master.zip_ file in your computers downloads and move it to the desired location on your computer
 * Right click the .zip file
 * Click 'WinZip'
 * Click 'Unzip to Here'
 * A folder _PowerPlatform-CleanlinessSolution-master_ will appear in the location of the Unzip
 ![Unzip](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Unzip%20File.png)
 
-### 2. The contents of the unzipped file will be used to upload Sample Data
-
-Install the solution into your environment
-
-Note: an unmanaged solution can be edited and exported, while a managed solution can not be edited or exported, only added onto with other solutions. If you would like to learn more about which solution is right for you read Microsoft's [Introduction to Solutions](https://docs.microsoft.com/en-us/powerapps/developer/common-data-service/introduction-solutions#managed-and-unmanaged-solutions) documentation. 
-We recommend using the unmanaged solution.
+### 2. Install the solution into your environment
 
 * Login to [Power Apps](https://make.powerapps.com) with your licensed Power Apps account 
 * Click Solutions in the left pane, and then click 'Import' in the top pane
 
 ![Click Solutions](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CleanlinessSolution/master/docs/images/Install_1.png)
+
+Two options for downloading the solution are available:
+* Cleanliness_1_0_0_9_managed.zip
+* Cleanliness_1_0_0_10_unmanaged.zip
+
+Note: an unmanaged solution can be edited but when the solution is deleted the individual components, such as an application, remain and are required to be individually deleted.
+A managed solution cannot be edited and can only be added onto with the import of other solutions. When the solution is deleted all components are removed.
+
+If you would like to learn more about which solution is right for you read Microsoft's [Introduction to Solutions](https://docs.microsoft.com/en-us/powerapps/developer/common-data-service/introduction-solutions#managed-and-unmanaged-solutions) documentation.” 
 
 * Click 'Choose File'
 
