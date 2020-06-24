@@ -382,3 +382,24 @@ Before you can complete this section ensure [Microsoft Power BI Desktop](https:/
 The Power BI Dashboard will now be viewable in the model driven app: Cleanliness Management
 
 ![Confirm Power BI](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Power%20BI%20Confirm.png)
+
+## Test Cleanliness Solution
+
+_Feedback Kiosk App_
+* Create Feedback for a select work area
+* Approve the feedback was collected in the 'Cleanliness Management' App
+
+_Cleanliness Management_
+* Assign Jobs to employees in the Dashboard view 'Unassigned Jobs Today'- Assuming the flow 'Schedule Daily Jobs' has been run
+* Filters the Power BI Graphs to view feedback by each work area
+* Setup a work area
+* Setup a Job Template
+  * Input Frequency Scheduling for the Job Template
+  * Create and Assign Tasks Templates to the Job Template 
+
+_Employee App_
+* View Unassigned Jobs, Claim a Job and then complete the job in 'View My Jobs'
+* Report an Issue to the Manager
+  * Confirm the issue has been submitted by observing it in 'Unclaimed Jobs'
+* Provide Feedback on a select area of the store
+  * View the feedback in the in the 'Cleanliness Management' App
