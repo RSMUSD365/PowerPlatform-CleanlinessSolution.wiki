@@ -226,7 +226,7 @@ If you installed an unmanaged solution:
 
 * Click 'Choose File'
 * Open the _PowerPlatform-CleanlinessSolution-master_ folder from the unzip location and select the _Sample Area.csv_
-* Click Next
+* Click 'Next'
 * Click 'Review Mapping'
 * Map the 'Source Fields' Name & Description  
 * Map the '(Do Not Modify)' fields to 'Ignore'
@@ -309,6 +309,7 @@ The Feedback data is used to make the Power BI graphs. To see the Power BI visua
 ![Feedback Mapping](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Feedback%20CSV.png)
 
 * Click 'Finish Import'
+
 _Note: Typically, Feedback Data will be generated from customer in the Feedback Kiosk App and from employees from the Employee App_
 
 ## Configure Flows and Business Processes    
