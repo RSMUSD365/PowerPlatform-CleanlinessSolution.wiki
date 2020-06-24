@@ -66,7 +66,7 @@ Cleanliness will now be a solution within your environments Power Apps > Solutio
 * Check the box for the user
 * Click 'Manage Roles'
 * Select a 'Role Name' and click 'Ok'
-* Close the 'Advanced Settings' tab
+* Close the 'Advanced Settings' tab in the web browser
 
 ![Security Roles](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Security%20Roles%20Users.png)
 
