@@ -24,7 +24,7 @@
 Note: an unmanaged solution can be edited and exported, while a managed solution can not be edited or exported, only added onto with other solutions. If you would like to learn more about which solution is right for you read Microsoft's [Introduction to Solutions](https://docs.microsoft.com/en-us/powerapps/developer/common-data-service/introduction-solutions#managed-and-unmanaged-solutions) documentation. We recommend using the unmanaged solution.
 
 * Login to [Power Apps](https://make.powerapps.com) with your licensed Power Apps account 
-* Click Solutions in the left pane, and then click "Import" in the top pane
+* Click Solutions in the left pane, and then click 'Import' in the top pane
 
 ![Click Solutions](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CleanlinessSolution/master/docs/images/Install_1.png)
 
@@ -33,7 +33,7 @@ Note: an unmanaged solution can be edited and exported, while a managed solution
 ![Choose File](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/ChooseFile.png)
 
 Note: some warnings may display and will be resolved using this guide
-* Click Downloaded Solution File
+* Click 'Downloaded Solution File'
 * Click 'Next'
 * Click 'Next'
 * Click 'Import'
@@ -60,12 +60,12 @@ Cleanliness will now be a solution within your environments Power Apps > Solutio
 
 ![Power Apps Gear - Settings](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/PowerAps%20Gear.png)
 
-* Click Advanced Settings
-* Click the Settings drop down arrow and select Security
-* Click Users
+* Click 'Advanced Settings'
+* Click the 'Settings' drop down arrow and select Security
+* Click 'Users'
 * Check the box for the user
-* Click Manage Roles
-* Select a Role Name and click Ok
+* Click 'Manage Roles'
+* Select a 'Role Name' and click 'Ok'
 
 ![Security Roles](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Security%20Roles%20Users.png)
 
