@@ -44,9 +44,9 @@ Note: some warnings may display and will be resolved using this guide
 Cleanliness will now be a solution within your environments Power Apps > Solutions
 
 **To Navigate to the Cleanliness solution:**
+* Login to [Power Apps](https://make.powerapps.com)
 * Open 'Solutions' in the left pane of the Power Apps environment
-* Check 'Cleanliness'
-* Select 'Edit'
+* Click 'Cleanliness'
 
 ![Solution Navigation](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Cleanliness%20Solution%20Nav.png)
 
