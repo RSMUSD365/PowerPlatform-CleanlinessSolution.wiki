@@ -12,14 +12,25 @@
 * Employee App: employees view, claim & complete jobs as well as report incidents and provide feedback to the manager
 * Management App: manage work areas, jobs and employees with visibility over the current state of the store
 
-## Power App Installation Instructions
-### 1. Install the solution into your environment
-* Download the latest Cleanliness release package from GitHub
+## Cleanliness Solution Installation Instructions
 
-  * [Cleanliness_1_0_0_9_managed.zip](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/Cleanliness_1_0_0_9_managed.zip?raw=true)
+### 1. Download the latest Cleanliness release package from GitHub
 
-  * [Cleanliness_1_0_0_10_unmanaged.zip](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/Cleanliness_1_0_0_10_unmanaged.zip?raw=true)
+**Download a _.zip_ from Github**
+* Click [Cleanliness Solution - Github](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution)
+* Click Clone or Download (in green)
+* Click Download ZIP
+  * A _PowerPlatform-CleanlinessSolution-master.zip_ of files from Github will download to your desktop
+* Find the _PowerPlatform-CleanlinessSolution.zip_ file in your computer downloads and move it to the desired location on your computer
+* Right click the .zip
+* Click 'WinZip'
+* Click 'Unzip to Here'
+* A folder _PowerPlatform-CleanlinessSolution-master_ will appear in the location of the Unzip
+![Unzip](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Unzip%20File.png)
 
+### 2. The contents of the unzipped file will be used to upload Sample Data
+
+Install the solution into your environment
 
 Note: an unmanaged solution can be edited and exported, while a managed solution can not be edited or exported, only added onto with other solutions. If you would like to learn more about which solution is right for you read Microsoft's [Introduction to Solutions](https://docs.microsoft.com/en-us/powerapps/developer/common-data-service/introduction-solutions#managed-and-unmanaged-solutions) documentation. 
 We recommend using the unmanaged solution.
@@ -167,19 +178,6 @@ Before moving into the next section confirm all flows have been turned on
 All data will be set up within the Cleanliness Management application.
 
 ### If you wish to use Sample Data follow the instructions below:
-**Download a _.zip_ from Github**
-* Click [Cleanliness Solution - Github](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution)
-* Click Clone or Download (in green)
-* Click Download ZIP
-  * A _PowerPlatform-CleanlinessSolution-master.zip_ of files from Github will download to your desktop
-* Find the _PowerPlatform-CleanlinessSolution.zip_ file in your computer downloads and move it to the desired location on your computer
-* Right click the .zip
-* Click 'WinZip'
-* Click 'Unzip to Here'
-* A folder _PowerPlatform-CleanlinessSolution-master_ will appear in the location of the Unzip
-![Unzip](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Unzip%20File.png)
-
-The contents of the unzipped file will be used to upload Sample Data
 
 ### 1.	Open the Cleanliness Management application
 * Within the Cleanliness Solution find the Cleanliness Management model driven app
