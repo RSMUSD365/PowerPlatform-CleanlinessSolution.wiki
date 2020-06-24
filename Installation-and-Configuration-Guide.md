@@ -22,7 +22,7 @@
 * Click Download ZIP
   * A _PowerPlatform-CleanlinessSolution-master.zip_ of files from Github will download to your computer
 
-![Github ZIP](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Download%20Zip.png)
+![Github ZIP](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Github%20Solution%20Zip.png)
 
 * Find the _PowerPlatform-CleanlinessSolution.zip_ file in your computers downloads and move it to the desired location on your computer
 * Right click the .zip file
