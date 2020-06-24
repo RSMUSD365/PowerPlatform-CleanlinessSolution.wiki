@@ -91,15 +91,17 @@ Cleanliness will now be a solution within your environments Power Apps > Solutio
 
 ### 2. Share applications with store employee and store manager user accounts, as noted in each security role
 The manager will have to share every app with every employees user account. An app can be shared with multiple users at one time. 
-* Within the Cleanliness solution check the application you wish to share 
-* Click Share in the top pane
+* Enter the installiation environment
+* Click 'Apps in the left pane
+* Click the ellepsis (...) of the app you wish to share
+* Click 'Share'
 
-![Share an App](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/ShareApp.png)
+![Share an App](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/2020-06-24%2010_57_31-.png)
 
 * Enter in the user name or email address of the user account to share the app with
   * Multiple users can be entered here
 * Check if you would like the user to be a Co-owner of the app
-* Click Share
+* Click 'Share'
 
 ## Configure the Flows
 Ensure the 4 flows of the Cleanliness solution are connected to the correct components:
