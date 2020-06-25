@@ -40,8 +40,6 @@ The following files will be used:
 
 ![Github Zip Files](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Github%20Zip%20Files.png)
 
-
-
 ### 2. Install the solution into your environment
 
 * Login to [Power Apps](https://make.powerapps.com) with your licensed Power Apps account 
@@ -76,10 +74,16 @@ Cleanliness will now be a solution within your environments Power Apps > Solutio
 
 **To Navigate to the Cleanliness solution:**
 * Login to [Power Apps](https://make.powerapps.com)
+* Select the environment the Cleanliness solution resides
+  * Click the environment in the top right of Power Apps
+  * Select from the environment list
+
+![Select Environment](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Select%20Environment.png)
+
 * Open 'Solutions' in the left pane of the Power Apps environment
 * Click 'Cleanliness'
 
-![Solution Navigation](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Cleanliness%20Solution%20Nav.png)
+![Solution-Cleanliness](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Solution-Cleanliness.png)
 
 ## Define Security Roles and Share Applications with Users
 * Cleanliness - Manager: will need access to all three applications
@@ -386,7 +390,7 @@ Before you can complete this section ensure [Microsoft Power BI Desktop](https:/
 ![Publish](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Publish.png)
 
 ### 3. Add the report to a Model Driven Dashboard
-* Search for [Power BI](https://app.powerbi.com) in a web browser, select the workspace you just published to, and click 'Datasets'
+* Open [Power BI](https://app.powerbi.com) in a web browser, select the workspace you just published to, and click 'Datasets'
 * Find CleanlinessSolutionPowerBI
 * Click the ellipses and select 'Settings'
 * Under Scheduled refresh, set “Keep your data up to date” to On, set “Refresh frequency” to Daily, then select Apply
@@ -406,7 +410,13 @@ Before you can complete this section ensure [Microsoft Power BI Desktop](https:/
 
 * Next select **Settings > Product > Features > Embedded content set Power BI visualization embedding** to On
 * Click Save 
-* Return to the Cleanliness solution
+
+* Navigate to the Cleanliness solution within [Power Apps](https://make.powerapps.com)
+* Open 'Solutions' in the left pane of the Power Apps environment
+* Click 'Cleanliness'
+
+![Solution-Cleanliness](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Solution-Cleanliness.png)
+
 * Click 'Cleanliness - Manager Dashboard'
 * Select the 'Iframe: Feedback Summary' component
 * Click 'Edit Component'
@@ -423,6 +433,15 @@ The Power BI Dashboard will now be viewable in the model driven app: Cleanliness
 ![Confirm Power BI](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Power%20BI%20Confirm.png)
 
 ## Test Cleanliness Solution
+
+To run an application:
+* Login to [Power Apps](https://make.powerapps.com)
+* Select the environment the Cleanliness solution resides
+* Navigate to the Cleanliness solution
+* Find the application you wish to run and select the ellipses (...) next to it
+* Click 'Play'
+
+![Play App](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Play%20Feedback%20Kiosk.png)
 
 _Feedback Kiosk App_
 * Create Feedback for a select work area
