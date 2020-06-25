@@ -28,8 +28,19 @@
 * Right click the .zip file
 * Click 'WinZip'
 * Click 'Unzip to Here'
-* A folder _PowerPlatform-CleanlinessSolution-master_ will appear in the location of the Unzip
+
 ![Unzip](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Unzip%20File.png)
+
+* A folder _PowerPlatform-CleanlinessSolution-master_ will appear in the location of the Unzip
+The following files will be used:
+* _Cleanliness 1_0_0_9_managed.zip_: contains a managed version of the Cleanliness Solution and will use to import the solution to your Power Apps environment
+* _Cleanliness_1_0_0_10_unmanaged.zip_: contains an unmanaged version of the Cleanliness Solution and will use to import the solution to your Power Apps environment
+* _CleanlinessSolutionPowerBI.pbix_: will be used to import the structure of a Power BI report and the placed into the Management - Dashboard
+* _Sample ... .csv_ files will be used to import sample data into the Cleanliness Management applicaiton
+
+![Github Zip Files](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Github%20Zip%20Files.png)
+
+
 
 ### 2. Install the solution into your environment
 
