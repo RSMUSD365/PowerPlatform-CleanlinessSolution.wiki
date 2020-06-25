@@ -323,9 +323,13 @@ The Feedback data is used to make the Power BI graphs. To see the Power BI visua
 _Note: Typically, Feedback Data will be generated from customer in the Feedback Kiosk App and from employees from the Employee App_
 
 ## Configure Flows and Business Processes    
+* Navigate to the Cleanliness Solution
 
 ### 1. Run the Flow: "Generate Daily Jobs” to test creating daily Jobs from the Job Templates and Task Templates
 * Click the “Schedule Daily Jobs” flow
+
+![Schedule Daily Jobs](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Cleanliness%20Schedule%20Daily%20Jobs.png)
+
 * To set the flow to run automatically, click “Edit” on the Power Automate screen
 
 ![Edit Flow](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Edit%20Flow%20Schedule%20Daily%20Jobs.png)
