@@ -227,7 +227,7 @@ All data will be set up within the Cleanliness Management application.
 ### 1.	Open the Cleanliness Management application
 * Within the Cleanliness Solution find the Cleanliness Management model driven app
 If you installed a managed solution:
-* Open 'Cleanliness Management' to launch the app designer
+* Click 'Cleanliness Management' to launch the app designer
 * Click 'Play' in the top right
 
 ![Play - App Designer](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Play%20Model%20from%20App%20Designer.png)
@@ -243,7 +243,7 @@ If you installed an unmanaged solution:
 ![Site Map](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/SiteMap.png)
 
 **To Load Sample Data into the system:**
-* Within the Cleanliness Management app, Click the drop down of Import From Excel & click Import from CSV
+* Click the drop down of Import From Excel & click Import from CSV
 
 ![Import From Excel](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Import%20From%20Excel.png)
 
@@ -267,7 +267,7 @@ The Job Templates data is used by the flow 'Schedule Daily Jobs' to create insta
 * Click Job Templates from the site map on the left
 
 **To Load Sample Data into the system:**
-* Within the Cleanliness Management app, Click the drop down of Import From Excel & click Import from CSV
+* Click the drop down of Import From Excel & click Import from CSV
 * Click 'Choose File'
 * Open the _PowerPlatform-CleanlinessSolution-master_ folder from the unzip location you downloaded form Github and select the _Sample Job Templates.csv_
 * Click Next
@@ -293,7 +293,7 @@ _Note: Identical Jobs in different areas of the store must be created as separat
 * Click Task Templates from the site map on the left
 
 **To Load Sample Data into the system:**
-* Within the Cleanliness Management app, Click the drop down of Import From Excel & click Import from CSV
+* Click the drop down of Import From Excel & click Import from CSV
 * Click 'Choose File'
 * Open the _PowerPlatform-CleanlinessSolution-master_ folder from the unzip location you downloaded form Github and select the _Sample Task Templates.csv_
 * Click Next
@@ -320,7 +320,7 @@ The Feedback data is used to make the Power BI graphs. To see the Power BI visua
 * Navigate to the Feedback screen by selecting from the Site Map on the left
 
 **To Load Sample Data into the system:**
-* Within the Cleanliness Management app, Click the drop down of Import From Excel & click Import from CSV
+* Click the drop down of Import From Excel & click Import from CSV
 * Click 'Choose File'
 * Open the _PowerPlatform-CleanlinessSolution-master_ folder from the unzip location you downloaded form Github and select the _Sample Feedback Data.csv_
 * Click Next
