@@ -44,6 +44,11 @@ The following files will be used:
 ### 2. Install the solution into your environment
 
 * Login to [Power Apps](https://make.powerapps.com) with your licensed Power Apps account 
+
+* Note the environment you are operating within, by viewing so in the top right of Power Apps
+
+![Power Apps Environment](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Power%20APps%20Environment.png)
+
 * Click Solutions in the left pane, and then click 'Import' in the top pane
 
 ![Click Solutions](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CleanlinessSolution/master/docs/images/Install_1.png)
