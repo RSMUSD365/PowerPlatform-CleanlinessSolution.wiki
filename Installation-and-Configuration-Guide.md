@@ -31,7 +31,8 @@
 
 ![Unzip](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Unzip%20File.png)
 
-A folder _PowerPlatform-CleanlinessSolution-master_ will appear in the location of the Unzip
+A folder _PowerPlatform-CleanlinessSolution-master_ will appear in the location of the Unzip.
+
 The following files will be used:
 * _Cleanliness 1_0_0_9_managed.zip_: contains a managed version of the Cleanliness Solution and will use to import the solution to your Power Apps environment
 * _Cleanliness_1_0_0_10_unmanaged.zip_: contains an unmanaged version of the Cleanliness Solution and will use to import the solution to your Power Apps environment
