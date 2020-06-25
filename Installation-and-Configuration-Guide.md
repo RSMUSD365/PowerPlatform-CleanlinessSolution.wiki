@@ -48,7 +48,7 @@ The following files will be used:
 
 ![Click Solutions](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CleanlinessSolution/master/docs/images/Install_1.png)
 
-Two options for downloading the solution are available:
+Two types of solutions are available for download:
 * Cleanliness_1_0_0_9_managed.zip
 * Cleanliness_1_0_0_10_unmanaged.zip
 
@@ -56,14 +56,15 @@ An unmanaged solution can be edited but when the solution is deleted the individ
 
 A managed solution cannot be edited and can only be added onto with the import of other solutions. When the solution is deleted all components are removed.
 
-If you would like to learn more about which solution is right for you read Microsoft's [Introduction to Solutions](https://docs.microsoft.com/en-us/powerapps/developer/common-data-service/introduction-solutions#managed-and-unmanaged-solutions) documentation.” 
+If you would like to learn more about which solution is right for you read Microsoft's [Introduction to Solutions](https://docs.microsoft.com/en-us/powerapps/developer/common-data-service/introduction-solutions#managed-and-unmanaged-solutions) documentation.
 
 * Click 'Choose File'
 
 ![Choose File](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/ChooseFile.png)
 
 _Note: some warnings may display and will be resolved using this guide_
-* Click the downloaded solution file
+* Find and open the folder _PowerPlatform-CleanlinessSolution-master_ that was unzipped from Github
+* Select the .zip file for the type of solution to be imported
 * Click 'Next'
 * Click 'Next'
 * Click 'Import'
