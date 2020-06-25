@@ -18,7 +18,7 @@
 
 **Download a _.zip_ from Github**
 * Click [Cleanliness Solution - Github](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution) _(open the link in a new tab)_
-* Click Clone or Download (in green)
+* Click Clone _(in green)_
 * Click Download ZIP
   * A _PowerPlatform-CleanlinessSolution-master.zip_ of files from Github will download to your computer
 
