@@ -418,6 +418,9 @@ Before you can complete this section ensure [Microsoft Power BI Desktop](https:/
 ![Solution-Cleanliness](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Solution-Cleanliness.png)
 
 * Click 'Cleanliness - Manager Dashboard'
+
+![Open Cleanliness Dashboard](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Open%20Cleanliness%20Dashboard.png)
+
 * Select the 'Iframe: Feedback Summary' component
 * Click 'Edit Component'
 
