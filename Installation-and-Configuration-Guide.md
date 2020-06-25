@@ -180,11 +180,13 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 * Click 'Save' to finish configuring the Flow
 * Return to the previous screen
 * Refresh the browser
-* Click Turn On, this will turn the flow on so it's ready for use
+* Click 'Turn On'
+  * If 'Turn Off' is displayed that means the flow is already on
 
 ![Flow On](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Flow%20On.png)
 
-* Verify a connection has been made by viewing the account in Connections; The account should be the same as the account you logged in and downloaded the solution with. Reference Image below for conformation.
+* Verify a connection has been made by viewing the account in Connections
+  * The account should be the same as the account you logged in and downloaded the solution with
 
 ![Verify Connection](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Verify%20Flow%20Connection.png)
 
