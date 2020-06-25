@@ -270,7 +270,7 @@ The Job Templates data is used by the flow 'Schedule Daily Jobs' to create insta
 * Click the drop down of Import From Excel & click Import from CSV
 * Click 'Choose File'
 * Open the _PowerPlatform-CleanlinessSolution-master_ folder from the unzip location you downloaded form Github and select the _Sample Job Templates.csv_
-* Click Next
+* Click 'Next'
 * Click 'Review Mapping'
 * Map the 'Source Fields' to match the image below
 * Map the 'Reoccurs Every X Minute'
@@ -296,7 +296,7 @@ _Note: Identical Jobs in different areas of the store must be created as separat
 * Click the drop down of Import From Excel & click Import from CSV
 * Click 'Choose File'
 * Open the _PowerPlatform-CleanlinessSolution-master_ folder from the unzip location you downloaded form Github and select the _Sample Task Templates.csv_
-* Click Next
+* Click 'Next'
 * Click 'Review Mapping'
 * Map the 'Source Fields' to match the image below
 * Map the '(Do Not Modify)' fields to 'Ignore'
@@ -323,7 +323,7 @@ The Feedback data is used to make the Power BI graphs. To see the Power BI visua
 * Click the drop down of Import From Excel & click Import from CSV
 * Click 'Choose File'
 * Open the _PowerPlatform-CleanlinessSolution-master_ folder from the unzip location you downloaded form Github and select the _Sample Feedback Data.csv_
-* Click Next
+* Click 'Next'
 * If you desire, Choose to 'Allow Duplicates'
 * Click 'Review Mapping'
 * Map the 'Source Fields' to match the image below
