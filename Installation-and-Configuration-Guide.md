@@ -72,7 +72,7 @@ _Note: some warnings may display and will be resolved using this guide_
 
 Cleanliness will now be a solution within your environments Power Apps > Solutions
 
-**To Navigate to the Cleanliness solution:**
+**How to Navigate to the Cleanliness solution:**
 * Login to [Power Apps](https://make.powerapps.com)
 * Select the environment the Cleanliness solution resides
   * Click the environment in the top right of Power Apps
