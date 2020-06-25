@@ -172,7 +172,7 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 
 * Configure the Common Data Service (current environment) by clicking the + symbol; The page will navigate away and refresh with both connectors showing as connected
   * This can be verified when a green check is seen within the connection
-  * If the page does not refresh you will need to 'Sign In' using your account information
+  * If the page does not refresh you will need to 'Sign In' with your licensed Power Apps account
 * Click 'Continue' to complete the setup of the connections
 
 ![Flow Continue Verify](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Flow%20Continue%20%26%20Verify.png)
