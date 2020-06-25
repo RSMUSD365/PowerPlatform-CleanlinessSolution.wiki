@@ -182,7 +182,7 @@ Ensure the 4 flows of the Cleanliness solution are connected to the correct comp
 ![Verify Connection](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Verify%20Flow%20Connection.png)
 
 * Close the tab for the “Send Push Notification for one-time Jobs”
-* Click to navigate back to the Cleanliness solution
+
 ### 3. Configure a connection for the  “Schedule Daily Jobs” flow   
 * Begin in the Cleanliness solution
 * Click the “Schedule Daily Jobs” flow 
