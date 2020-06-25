@@ -235,7 +235,7 @@ If you installed an unmanaged solution:
 ![Import From Excel](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Import%20From%20Excel.png)
 
 * Click 'Choose File'
-* Open the _PowerPlatform-CleanlinessSolution-master_ folder from the unzip location and select the _Sample Area.csv_
+* Open the _PowerPlatform-CleanlinessSolution-master_ folder from the unzip location you downloaded form Github and select the _Sample Area.csv_
 * Click 'Next'
 * Click 'Review Mapping'
 * Map the 'Source Fields' Name & Description  
@@ -256,7 +256,7 @@ The Job Templates data is used by the flow 'Schedule Daily Jobs' to create insta
 **To Load Sample Data into the system:**
 * Within the Cleanliness Management app, Click the drop down of Import From Excel & click Import from CSV
 * Click 'Choose File'
-* Open the _PowerPlatform-CleanlinessSolution.zip_ unzipped folder from your desktop and select the _Sample Job Templates.csv_
+* Open the _PowerPlatform-CleanlinessSolution-master_ folder from the unzip location you downloaded form Github and select the _Sample Job Templates.csv_
 * Click Next
 * Click 'Review Mapping'
 * Map the 'Source Fields' to match the image below
@@ -282,7 +282,7 @@ _Note: Identical Jobs in different areas of the store must be created as separat
 **To Load Sample Data into the system:**
 * Within the Cleanliness Management app, Click the drop down of Import From Excel & click Import from CSV
 * Click 'Choose File'
-* Open the _PowerPlatform-CleanlinessSolution.zip_ unzipped folder from your desktop and select the _Sample Task Templates.csv_
+* Open the _PowerPlatform-CleanlinessSolution-master_ folder from the unzip location you downloaded form Github and select the _Sample Task Templates.csv_
 * Click Next
 * Click 'Review Mapping'
 * Map the 'Source Fields' to match the image below
@@ -309,7 +309,7 @@ The Feedback data is used to make the Power BI graphs. To see the Power BI visua
 **To Load Sample Data into the system:**
 * Within the Cleanliness Management app, Click the drop down of Import From Excel & click Import from CSV
 * Click 'Choose File'
-* Open the _PowerPlatform-CleanlinessSolution.zip_ unzipped folder from your desktop and select the _Sample Feedback Data.csv_
+* Open the _PowerPlatform-CleanlinessSolution-master_ folder from the unzip location you downloaded form Github and select the _Sample Feedback Data.csv_
 * Click Next
 * If you desire, Choose to 'Allow Duplicates'
 * Click 'Review Mapping'
