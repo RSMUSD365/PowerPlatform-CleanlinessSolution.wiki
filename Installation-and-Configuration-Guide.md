@@ -368,7 +368,7 @@ Before you can complete this section ensure [Microsoft Power BI Desktop](https:/
 ### 1. Grab your Power Apps Environment URL
 * Begin in the environment the Cleanliness solution resides
 * Click the gear in the top right
-* Click Admin Center
+* Click 'Admin Center'
 * Select your environment
 * Copy the Environment URL
 * Return to the Cleanliness Solution
@@ -418,7 +418,7 @@ Before you can complete this section ensure [Microsoft Power BI Desktop](https:/
 ![Admin Center](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Admin%20Center.png)
 
 * Next select **Settings > Product > Features > Embedded content set Power BI visualization embedding** to On
-* Click Save 
+* Click 'Save' 
 
 * Navigate to the Cleanliness solution within [Power Apps](https://make.powerapps.com)
 * Open 'Solutions' in the left pane of the Power Apps environment
@@ -457,7 +457,7 @@ To run an application:
 
 _Feedback Kiosk App_
 * Create Feedback for a select work area
-* Approve the feedback was collected in the 'Cleanliness Management' App
+* Approve the feedback was collected in the 'Cleanliness Management' App - Feedbacks
 
 _Cleanliness Management_
 * Assign Jobs to employees in the Dashboard view 'Unassigned Jobs Today'- Assuming the flow 'Schedule Daily Jobs' has been run
