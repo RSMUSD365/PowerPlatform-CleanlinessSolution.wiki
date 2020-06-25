@@ -228,7 +228,7 @@ All data will be set up within the Cleanliness Management application.
 * Within the Cleanliness Solution find the Cleanliness Management model driven app
 If you installed a managed solution:
 * Open 'Cleanliness Management' to launch the app designer
-* Click Play in the top right
+* Click 'Play' in the top right
 
 ![Play - App Designer](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Play%20Model%20from%20App%20Designer.png)
 
