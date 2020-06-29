@@ -312,12 +312,12 @@ Add an image to a task:
 
 _Note: task templates with the same name, such as "Clean Sinks" are different tasks and need to be edited separate_
 
-[image]
+![Identical Tasks - Clean Sinks](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Clean%20Sinks%20-%20Image.png)
 
 * Set 'Image Disabled' to No
 * Select 'Upload Image'
 
-
+![Upload a Task Image](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Task%20-%20Upload%20Image.png)
 
 * Choose the image you would like to upload
   * 5 samples images have been included in the _PowerPlatform-CleanlinessSolution-master.zip_ from Github
