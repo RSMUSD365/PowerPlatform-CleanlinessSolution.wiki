@@ -324,6 +324,8 @@ _Note: task templates with the same name, such as "Clean Sinks" are different ta
   * The images are prefixed with _Sample -....jpg_
 * Save and Close
 
+_Note: if the image does not appear the first time, refresh the page_
+
 **To setup you own master data**
 * Click + New to create a new Task Template
 * Enter in the General Information
