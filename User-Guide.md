@@ -156,6 +156,7 @@ Unassigned Jobs > Claiming a job updates the job in CDS – assignedto: current 
 Report an Issue > Submitting an issue creates a new Job record based on form inputs (will be unassigned because the assignedto field is blank) frequencytype: “One Time” and jobtype: “Cleaning”; a task will also be created where jobid is the newly created Job
 6.	Submitting feedback on the ‘Submit Feedback’ screen
 Submit Feedback > Submitting feedback creates a new Feedback record based on form inputs
+
 _Note: The executor of this scenario should understand cases and be able to explain what functionality user can setup and implement with cases_
 
 ## Cleanliness Management
