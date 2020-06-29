@@ -305,6 +305,21 @@ _Note: Identical Jobs in different areas of the store must be created as separat
 
 * Click 'Finish Import'
 
+_Note: the data has import without images for each task_
+
+Add an image to a task:
+* Select a Task
+
+_Note: task templates with the same name, such as "Clean Sinks" are different tasks and need to be edited separate_
+
+[image]
+
+* Set 'Image Disabled' to No
+* Select 'Upload Image'
+* Choose the image you would like to upload
+  * 5 samples images have been included in the _PowerPlatform-CleanlinessSolution-master.zip_ from Github
+* Save and Close
+
 **To setup you own master data**
 * Click + New to create a new Task Template
 * Enter in the General Information
