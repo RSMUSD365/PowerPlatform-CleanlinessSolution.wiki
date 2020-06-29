@@ -200,11 +200,11 @@ The next part of our cleanliness strategy is to configure how we plan to clean a
   * A Job Template defines where to clean, what must be done, how often to schedule the work
   * Here we have all the Job Templates we've created to keep our retail space clean and tidy
 2.	Select the Sanitize Surfaces (Job Template)
-  * Let me pick one so you can see how to configure the reoccurrence and scheduling for each job as well as the individual tasks of the job
+  * Let's pick one to see how to configure the reoccurrence and scheduling for each job as well as the individual tasks of the job
 3.	Scroll down to the Frequency Scheduling section
   * Here the manager is able to define the recurrence of the job by selecting the frequency type and days of the week the job will run on
-  * Like I mentioned earlier, a Job Template is really the blueprint for our jobs 
-  * Every day before we open, a job creating engine will use the data in our Job Templates to create individual jobs to be assigned and completed
+  * A Job Template is really the blueprint for our jobs 
+  * Every day before opening, a job creating engine will use the data in our Job Templates to create individual jobs to be assigned and completed
 4.	Scroll down to the Task Templates
   * Here we have the individual tasks that must be completed before the job can be marked as done
   * New Tasks can be added by selecting New Task Template
@@ -215,7 +215,7 @@ Now that we've covered the setup, let’s discuss day to day management.
 1.	Select Dashboard from the site map
   * This is configurable and has been prioritized my dashboard to prioritize daily job assignments
 2.	View the list Unassigned Jobs Today
-  * We have made unassigned jobs list actionable so I can quickly assign one job anyone on my team
+  * We have made unassigned jobs list actionable to quickly assign one job to any employee
   * Select within the Assigned To cell to enter in the name of the employee you wish to assign the job
   * This will make the job visible in the Employee Apps' My Jobs area
 3.	View the bar chart All Jobs Today
@@ -224,11 +224,10 @@ Now that we've covered the setup, let’s discuss day to day management.
   * The other import part of being a manger is reviewing and approving feedback
   * From the pending feedback screen, we can approve or reject feedback
   * Select within the Manager Approval cell to set the feedback to Approved or Denied
-  * Most of the time I’m going approve it, but in the case where we might have abuse of a customer feedback kiosk or fishy data, we might want to not include it in our reporting
+  * Most of the time the manager will approve it, but in the case where we might have abuse of a customer feedback kiosk or fishy data, we might want to not include it in our reporting
 5.	View the Power BI graphs
-  * Viewing the feedback from today (6/15) it looks like the Common Area has a lot of negative feedback
-  * To adapt, we can adjust our cleaning frequency of job within that area to make sure customer have a positive experience entering the store
-  * I can adjust my schedule by going to Job Templates > Surfaces and adjust the frequency from 60 to 30 minutes essentially doubling the amount of time we're focusing on the front entrance
+  * To adapt to negative feedback in a work area, we can adjust our cleaning frequency of job within that area to make sure customer have a positive experience entering the store. For example, lets say the Front Entrance consistently has negative feedback
+  * To make this adjustment go to Job Templates > Sanitize Surfaces and adjust the frequency from 60 to 30 minutes essentially doubling the amount of time we're focusing on the front entrance
 
 _Note: The executor of this scenario should understand cases and be able to explain what functionality user can setup and implement with cases_
 
