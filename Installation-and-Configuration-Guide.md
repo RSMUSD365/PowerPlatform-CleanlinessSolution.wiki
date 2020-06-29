@@ -337,6 +337,9 @@ _Note: Identical tasks for different jobs must be created as separate Task Templ
 ### 5.	Configure the feedback data
 The Feedback data is used to make the Power BI graphs. To see the Power BI visuals data will need to be input into Feedbacks.
 * Navigate to the Feedback screen by selecting from the Site Map on the left
+  * Select the Approved Feedback view from the drop down
+
+![Approved Feedback](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Approved%20Feedback.png)
 
 **To Load Sample Data into the system:**
 * Click the drop down of Import From Excel & click Import from CSV
