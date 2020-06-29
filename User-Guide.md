@@ -88,12 +88,12 @@ _Note: The executor of this scenario should understand cases and be able to expl
   * Julie is greeted on the Employee App home screen with the options “View My Jobs”, “View Unassigned Jobs”, “Provide Feedback”, and “Report an Issue”
   * She checks her jobs for the day on the My Jobs screen, noting that they must be done at different points throughout her shift as indicated on the label of each job.
   * After she completes her jobs, she is able to report an issue relating to something she encounters during her shift
-  * She submits an issue and is returned to the Home screen
+    * She submits an issue and is returned to the Home screen
   * Julie then taps the “View Unassigned Jobs” button and sees the issue she submitted appears on the Unassigned Jobs screen, along with any other jobs from the day that have not been assigned to an employee by a manager
-  * She can claim a jobs on this page, or return to the Home screen
+    * She can claim a jobs on this page, or return to the Home screen
   * From the Home screen, Julie selects “Provide Feedback” which takes her to the Feedback submission screen
-  * Here she can submit feedback pertaining to something she encountered during her shift
-  * On submission of feedback, Julie is returned to the Home screen
+    * Here she can submit feedback pertaining to something she encountered during her shift
+    * On submission of feedback, Julie is returned to the Home screen
 
 ### Employee Use Case (Non-Technical)
 #### _View My Jobs_
