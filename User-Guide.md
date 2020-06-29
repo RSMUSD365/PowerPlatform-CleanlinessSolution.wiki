@@ -65,7 +65,7 @@ _Users can navigate to Microsoft Power BI through the website above. Also, they 
   * View the conformation message provided
   * Note: the conformation screen takes 10 seconds to return to the feedback input screen
     * This prevents customers from spamming inaccurate feedback 
-    * Note: the bad feedback screen displays a different conformation scree
+    * The bad feedback screen displays a different conformation scree
 5.	The customer moves on to continue shopping
 #### _Exit (Manager or Employee)_
 1.	Exit the Survey Collection screen
