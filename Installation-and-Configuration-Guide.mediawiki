@@ -316,6 +316,9 @@ _Note: task templates with the same name, such as "Clean Sinks" are different ta
 
 * Set 'Image Disabled' to No
 * Select 'Upload Image'
+
+
+
 * Choose the image you would like to upload
   * 5 samples images have been included in the _PowerPlatform-CleanlinessSolution-master.zip_ from Github
 * Save and Close
