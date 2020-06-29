@@ -321,6 +321,7 @@ _Note: task templates with the same name, such as "Clean Sinks" are different ta
 
 * Choose the image you would like to upload
   * 5 samples images have been included in the _PowerPlatform-CleanlinessSolution-master.zip_ from Github
+  * The images are prefixed with _Sample -....jpg_
 * Save and Close
 
 **To setup you own master data**
