@@ -425,7 +425,7 @@ Before you can complete this section ensure [Microsoft Power BI Desktop](https:/
 
 ![Publish](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Publish.png)
 
-### 3. Add the report to a Model Driven Dashboard
+### 3. Add a Personal Power BI Dashboard
 * Open [Power BI](https://app.powerbi.com) in a web browser, select the workspace you just published to, and click 'Datasets'
 * Find CleanlinessSolutionPowerBI
 * Click the ellipses and select 'Settings'
@@ -434,10 +434,28 @@ Before you can complete this section ensure [Microsoft Power BI Desktop](https:/
 ![Schedule Refresh](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Schedule%20Refresh.png)
 
 * Return to the workspace and click 'Reports'
-* Click the CleanlinessSolutionPowerBI report to open
-* Select **File > Embed** and copy the https:// link
+* Click the CleanlinessSolutionPowerBI to open the report
+* Open the 'Avg Feedback' tab
 
-![Embed Power BI](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Embed%20Power%20BI.png)
+[image]
+
+* Select 'Pin a live Page'
+
+[image]
+
+* Check 'New Dashboard'
+* Name the Dashboard, note the name for future steps
+* Click 'Pin live'
+
+_You will have an option to go to the dashboard if you would like, otherwise return to the CleanlinessSolutionPowerBI report._
+
+* Select the 'Area Distribution' tab
+* Click 'Pin a live Page'
+* Check 'Existing dashboard'
+* Select the dashboard create in the steps above from the 'Select existing dashboard'
+* Click 'Pin live'
+
+_To view the dashboard return to the workspace and click 'Dashboards', then select the dashboard._
 
 * Login to [Power Apps](https://make.powerapps.com) and enter the environment where the Cleanliness solution resides
 * Click the gear in the top right and then select 'Admin center'
@@ -453,23 +471,23 @@ Before you can complete this section ensure [Microsoft Power BI Desktop](https:/
 
 ![Solution-Cleanliness](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Solution-Cleanliness.png)
 
-* Click 'Cleanliness - Management Dashboard'
+* Find the model-driven app 'Cleanliness Mangement'
+* Select the 3 ellipses (...)
+* Click 'Play'
 
-![Open Cleanliness Dashboard](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Open%20Cleanliness%20Dashboard.png)
+[image]
 
-* Select the 'Iframe: Feedback Summary' component
-* Click 'Edit Component'
+The app will open and display the following page:
 
-![Select Iframe](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Select%20IFrame.png)
+* Click 'New'
+* Click 'Power BI Dashboard'
+* When the 'Power BI Dashboard Properties' pop up display's select the workspace and dashboard you created in [Power BI](https://app.powerbi.com)
+* Click 'Save' 
 
-* Delete the contents of the ‘URL’ field and paste in the Embed URL link from the Power BI Report
-* Click 'Ok'
-* Click 'Save' and 'Close'
+You have now created a personal Power BI dashboard for the Cleanliness - Management application
+
+* To filter the Power BI dashboard tiles select the name of the tile and a window will open where filtering is allowed
 * When you have returned to the Solution, click 'Publish all customization's' it the top banner
-
-The Power BI Dashboard will now be viewable in the model driven app: Cleanliness Management
-
-![Confirm Power BI](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Power%20BI%20Confirm.png)
 
 ## Test Cleanliness Solution
 
