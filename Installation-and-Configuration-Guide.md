@@ -226,6 +226,7 @@ All data will be set up within the Cleanliness Management application.
 
 ### 1.	Open the Cleanliness Management application
 * Within the Cleanliness Solution find the Cleanliness Management model driven app
+
 If you installed a managed solution:
 * Click 'Cleanliness Management' to launch the app designer
 * Click 'Play' in the top right
