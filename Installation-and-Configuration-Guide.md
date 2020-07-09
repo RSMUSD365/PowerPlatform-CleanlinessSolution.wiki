@@ -34,8 +34,8 @@
 A folder _PowerPlatform-CleanlinessSolution-master_ will appear in the location of the Unzip.
 
 The following files will be used:
-* _Cleanliness 1_0_0_12_managed.zip_: contains a managed version of the Cleanliness Solution and will use to import the solution to your Power Apps environment
-* _Cleanliness_1_0_0_12_unmanaged.zip_: contains an unmanaged version of the Cleanliness Solution and will use to import the solution to your Power Apps environment
+* _Cleanliness_managed.zip_: contains a managed version of the Cleanliness Solution and will use to import the solution to your Power Apps environment
+* _Cleanliness_unmanaged.zip_: contains an unmanaged version of the Cleanliness Solution and will use to import the solution to your Power Apps environment
 * _CleanlinessSolutionPowerBI.pbix_: will be used to import the structure of a Power BI report and the placed into the Cleanliness - Management Dashboard
 * _Sample...csv_: files will be used to import sample data into the Cleanliness Management application
 
@@ -54,8 +54,8 @@ The following files will be used:
 ![Click Solutions](https://raw.githubusercontent.com/RSMUSD365/PowerPlatform-CleanlinessSolution/master/docs/images/Install_1.png)
 
 Two types of solutions are available for download:
-* Cleanliness_1_0_0_12_managed.zip
-* Cleanliness_1_0_0_12_unmanaged.zip
+* Cleanliness_managed.zip
+* Cleanliness_unmanaged.zip
 
 An unmanaged solution can be edited but when the solution is deleted the individual components, such as an application, remain and are required to be individually deleted.
 
