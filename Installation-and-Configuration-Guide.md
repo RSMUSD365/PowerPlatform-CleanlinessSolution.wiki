@@ -437,11 +437,11 @@ Before you can complete this section ensure [Microsoft Power BI Desktop](https:/
 * Click the CleanlinessSolutionPowerBI to open the report
 * Open the 'Avg Feedback' tab
 
-[image]
+![Average Feedback Tab](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Avg%20Feedback%20Tab.png)
 
 * Select 'Pin a live Page'
 
-[image]
+![Pin a live Page](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Pin%20a%20live%20Page.png)
 
 * Check 'New Dashboard'
 * Name the Dashboard, note the name for future steps
@@ -475,9 +475,11 @@ _To view the dashboard return to the workspace and click 'Dashboards', then sele
 * Select the 3 ellipses (...)
 * Click 'Play'
 
-[image]
+![Play a Model Driven App](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Play%20Model%20Driven%20App.png)
 
 The app will open and display the following page:
+
+![Cleanliness Management App](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Cleanliness%20-%20Management%20App.png)
 
 * Click 'New'
 * Click 'Power BI Dashboard'
