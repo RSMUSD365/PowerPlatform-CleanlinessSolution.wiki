@@ -447,7 +447,7 @@ Before you can complete this section ensure [Microsoft Power BI Desktop](https:/
 * Name the Dashboard, note the name for future steps
 * Click 'Pin live'
 
-_You will have an option to go to the dashboard if you would like, otherwise return to the CleanlinessSolutionPowerBI report._
+_You will have an option to go to the dashboard if you would like, otherwise return to the CleanlinessSolutionPowerBI report_
 
 * Select the 'Area Distribution' tab
 * Click 'Pin a live Page'
@@ -455,7 +455,7 @@ _You will have an option to go to the dashboard if you would like, otherwise ret
 * Select the dashboard create in the steps above from the 'Select existing dashboard'
 * Click 'Pin live'
 
-_To view the dashboard return to the workspace and click 'Dashboards', then select the dashboard._
+_To view the dashboard return to the workspace and click 'Dashboards', then select the dashboard_
 
 * Login to [Power Apps](https://make.powerapps.com) and enter the environment where the Cleanliness solution resides
 * Click the gear in the top right and then select 'Admin center'
@@ -472,10 +472,10 @@ _To view the dashboard return to the workspace and click 'Dashboards', then sele
 ![Solution-Cleanliness](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Solution-Cleanliness.png)
 
 * Find the model-driven app 'Cleanliness Mangement'
-* Select the 3 ellipses (...)
-* Click 'Play'
+* Click 'Cleanliness Management' to launch the app designer
+* Click 'Play' in the top right
 
-![Play a Model Driven App](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Play%20Model%20Driven%20App.png)
+![Play - App Designer](https://github.com/RSMUSD365/PowerPlatform-CleanlinessSolution/blob/master/docs/images/Play%20Model%20from%20App%20Designer.png)
 
 The app will open and display the following page:
 
